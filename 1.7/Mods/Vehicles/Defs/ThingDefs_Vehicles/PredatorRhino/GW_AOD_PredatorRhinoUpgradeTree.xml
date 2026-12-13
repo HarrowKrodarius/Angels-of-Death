@@ -1,0 +1,725 @@
+<Defs>
+
+	<Vehicles.UpgradeTreeDef>
+		<defName>GW_AOD_RhinoChassis_UpgradeTree</defName>
+		
+		<nodes>
+			<li>
+				<key>PredatorRoof</key>
+				<label>Predator Roof</label>
+				<description>The Rhino’s roof is reinforced armor plating that protects the vehicle’s interior and passengers from overhead attacks while maintaining structural integrity during combat.</description>
+				
+				<icon>Things/Vehicles/PredatorAndRhino/Predator/Predator_TopGraphic_east</icon>
+				
+				<disableIfUpgradeNodesEnabled>
+					<li>RhinoRoof</li>
+				</disableIfUpgradeNodesEnabled>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>10</HP_Ceramite>
+				</ingredients>
+				
+				<gridCoordinate>(5, 15)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<graphicOverlays>
+					<li>
+						<graphicData>
+							<texPath>Things/Vehicles/PredatorAndRhino/Predator/Predator_TopGraphic</texPath>
+							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+							<drawOffset>(0,0,0)</drawOffset>
+							<drawSize>(5,5)</drawSize>
+							<layer>1</layer>
+							<shaderType>CutoutComplexPattern</shaderType>
+						</graphicData>
+					</li>
+				</graphicOverlays>
+			</li>
+			<li>
+				<key>RhinoRoof</key>
+				<label>Rhino Roof</label>
+				<description>Rhino roof.</description>
+				
+				<icon>Things/Vehicles/PredatorAndRhino/Rhino/Rhino_TopGraphic_east</icon>
+				
+				<disableIfUpgradeNodesEnabled>
+					<li>PredatorRoof</li>
+				</disableIfUpgradeNodesEnabled>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>10</HP_Ceramite>
+				</ingredients>
+				
+				<gridCoordinate>(10, 15)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<graphicOverlays>
+					<li>
+						<graphicData>
+							<texPath>Things/Vehicles/PredatorAndRhino/Rhino/Rhino_TopGraphic</texPath>
+							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+							<drawOffset>(0,0,0)</drawOffset>
+							<drawSize>(5,5)</drawSize>
+							<layer>1</layer>
+							<shaderType>CutoutComplexPattern</shaderType>
+						</graphicData>
+					</li>
+				</graphicOverlays>
+			</li>
+			<li>
+				<key>SponsonPlatform</key>
+				<label>Sponson Platform</label>
+				<description>Sponson Platform.</description>
+				
+				<icon>Things/Vehicles/PredatorAndRhino/SponsonPlatform/Platform_Sponson_east</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>10</HP_Ceramite>
+				</ingredients>
+				
+				<gridCoordinate>(15, 15)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<graphicOverlays>
+					<li>
+						<graphicData>
+							<texPath>Things/Vehicles/PredatorAndRhino/SponsonPlatform/Platform_Sponson</texPath>
+							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+							<drawOffset>(0,0,0)</drawOffset>
+							<drawSize>(5,5)</drawSize>
+							<layer>2</layer>
+							<shaderType>CutoutComplexPattern</shaderType>
+						</graphicData>
+					</li>
+				</graphicOverlays>
+			</li>
+			
+			<li>
+				<key>PredTurretPlasma</key>
+				<label>Predator plasma turret</label>
+				<description>The Predator’s plasma turret is a high-energy, turret-mounted weapon that fires superheated plasma bolts, capable of melting through enemy armor and fortified positions with precision and devastating effect.</description>
+				<icon>Things/Vehicles/PredatorAndRhino/PredTurrets/PredTurret_PlasmaCannon</icon>
+				<work>7500</work>
+				<gridCoordinate>(5, 20)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				<disableIfUpgradeNodesEnabled>
+					<li>PredTurretBaal</li>
+					<li>PredTurretLas</li>
+					<li>PredTurretAutoCannon</li>
+				</disableIfUpgradeNodesEnabled>
+				
+				<prerequisiteNodes>
+					<li>PredatorRoof</li>
+				</prerequisiteNodes>
+				<upgrades>
+					<li Class="Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_PredatorExecutioner_MainTurret_Rhino</turretDef>
+								<renderProperties>
+									<north>(0, 0.1)</north>
+									<south>(0, 0.2)</south>
+									<east>(0, 0.5)</east>
+								</renderProperties>
+								<drawLayer>3</drawLayer>
+								<gizmoLabel>Main Turret</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0, 2)</aimPieOffset>
+								<key>mainTurret</key>
+							</li>
+						</turrets>
+						<removeTurrets>
+							<li>mainTurret</li>
+						</removeTurrets>
+					</li>
+				</upgrades>
+				<ingredients>
+					<Steel>100</Steel>
+					<GW_VehicleCannon>1</GW_VehicleCannon>
+					<HP_Ceramite>100</HP_Ceramite>
+					<HP_Adamantium>5</HP_Adamantium>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+			</li>
+			<li>
+				<key>PredTurretBaal</key>
+				<label>Predator Baal Turret</label>
+				<description>The Predator Baal is a fast-attack variant equipped with a flamestorm cannon and additional heavy bolters, built to scorch enemy infantry and clear fortifications with overwhelming fire.</description>
+				<icon>Things/Vehicles/PredatorAndRhino/PredTurrets/PredTurret_Baal</icon>
+				<work>7500</work>
+				<gridCoordinate>(10, 20)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				<disableIfUpgradeNodesEnabled>
+					<li>PredTurretPlasma</li>
+					<li>PredTurretLas</li>
+					<li>PredTurretAutoCannon</li>
+				</disableIfUpgradeNodesEnabled>
+				
+				<prerequisiteNodes>
+					<li>PredatorRoof</li>
+				</prerequisiteNodes>
+				<upgrades>
+					<li Class="Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_BaalPredator_MainTurret_Rhino</turretDef>
+								<renderProperties>
+									<north>(0, 0.1)</north>
+									<south>(0, 0.2)</south>
+									<east>(0, 0.5)</east>
+								</renderProperties>
+								<drawLayer>3</drawLayer>
+								<gizmoLabel>Main Turret</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0, 2)</aimPieOffset>
+								<key>mainTurret</key>
+							</li>
+						</turrets>
+						<removeTurrets>
+							<li>mainTurret</li>
+						</removeTurrets>
+					</li>
+				</upgrades>
+				<ingredients>
+					<Steel>100</Steel>
+					<GW_VehicleCannon>1</GW_VehicleCannon>
+					<HP_Ceramite>100</HP_Ceramite>
+					<HP_Adamantium>5</HP_Adamantium>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+			</li>
+			<li>
+				<key>PredTurretLas</key>
+				<label>Predator Annihilator turret</label>
+				<description>The Predator Annihilator is a heavy-weapon variant, fitted with a massive, high-caliber main cannon and secondary weapons, designed to destroy enemy armor and fortifications with devastating firepower.</description>
+				<icon>Things/Vehicles/PredatorAndRhino/PredTurrets/PredTurret_Lasgun</icon>
+				<work>7500</work>
+				<gridCoordinate>(15, 20)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				<disableIfUpgradeNodesEnabled>
+					<li>PredTurretPlasma</li>
+					<li>PredTurretBaal</li>
+					<li>PredTurretAutoCannon</li>
+				</disableIfUpgradeNodesEnabled>
+				
+				<prerequisiteNodes>
+					<li>PredatorRoof</li>
+				</prerequisiteNodes>
+				<upgrades>
+					<li Class="Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_PredatorAnihilator_MainTurret_Rhino</turretDef>
+								<renderProperties>
+									<north>(0, 0.1)</north>
+									<south>(0, 0.2)</south>
+									<east>(0, 0.5)</east>
+								</renderProperties>
+								<drawLayer>3</drawLayer>
+								<gizmoLabel>Main Turret</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0, 2)</aimPieOffset>
+								<key>mainTurret</key>
+							</li>
+						</turrets>
+						<removeTurrets>
+							<li>mainTurret</li>
+						</removeTurrets>
+					</li>
+				</upgrades>
+				<ingredients>
+					<Steel>100</Steel>
+					<GW_VehicleCannon>1</GW_VehicleCannon>
+					<HP_Ceramite>100</HP_Ceramite>
+					<HP_Adamantium>5</HP_Adamantium>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+			</li>
+			<li>
+				<key>PredTurretAutoCannon</key>
+				<label>Predator autocannon turret</label>
+				<description>The Predator’s main autocannon is a high-velocity, rapid-fire weapon designed to punch through enemy armor and mow down infantry with sustained, accurate fire.</description>
+				<icon>Things/Vehicles/PredatorAndRhino/PredTurrets/PredTurret_Autocannon</icon>
+				<work>7500</work>
+				<gridCoordinate>(20, 20)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				<disableIfUpgradeNodesEnabled>
+					<li>PredTurretPlasma</li>
+					<li>PredTurretBaal</li>
+					<li>PredTurretLas</li>
+				</disableIfUpgradeNodesEnabled>
+				
+				<prerequisiteNodes>
+					<li>PredatorRoof</li>
+				</prerequisiteNodes>
+				<upgrades>
+					<li Class="Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_Predator_MainTurret_Rhino</turretDef>
+								<renderProperties>
+									<north>(0, 0.1)</north>
+									<south>(0, 0.2)</south>
+									<east>(0, 0.5)</east>
+								</renderProperties>
+								<drawLayer>3</drawLayer>
+								<gizmoLabel>Main Turret</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0, 2)</aimPieOffset>
+								<key>mainTurret</key>
+							</li>
+						</turrets>
+						<removeTurrets>
+							<li>mainTurret</li>
+						</removeTurrets>
+					</li>
+				</upgrades>
+				<ingredients>
+					<Steel>100</Steel>
+					<GW_VehicleCannon>1</GW_VehicleCannon>
+					<HP_Ceramite>100</HP_Ceramite>
+					<HP_Adamantium>5</HP_Adamantium>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+			</li>
+			
+			<li>
+				<key>SideSponsonUpgrade_Bolter</key>
+				<label>Sponson bolters</label>
+				<description>The Rhino’s side sponson bolter turrets are small, mounted weapons on either side of the vehicle, providing suppressive fire against infantry and light threats while the transport moves through the battlefield.</description>
+				<icon>Things/Vehicles/PredatorAndRhino/Sponsons/Sponson_Bolter</icon>
+				<work>5000</work>
+				<gridCoordinate>(20, 15)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<disableIfUpgradeNodesEnabled>
+					<li>SideSponsonUpgrade_Flamer</li>
+					<li>SideSponsonUpgrade_Laser</li>
+				</disableIfUpgradeNodesEnabled>
+				
+				<prerequisiteNodes>
+					<li>SponsonPlatform</li>
+				</prerequisiteNodes>
+				<upgrades>
+					<li Class="Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_AOD_PredatorRhino_SponsonBolter</turretDef>
+								<renderProperties>
+									<north>(-1.7, -0.2)</north>
+									<south>(1.7, -0.2)</south>
+									<east>(0, 1.6)</east>
+									<west>(0, -1.3)</west>
+								</renderProperties>
+								<drawLayer>1</drawLayer>
+								<gizmoLabel>side bolter 1</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0.0, 0.2)</aimPieOffset>
+								<angleRestricted>(-135,-45)</angleRestricted>
+								<key>sideSponsonA</key>
+							</li>
+							<li>
+								<turretDef>GW_AOD_PredatorRhino_SponsonBolter</turretDef>
+								<renderProperties>
+									<north>(1.7, -0.2)</north>									
+									<south>(-1.7, -0.2)</south>
+									<east>(0, -1.3)</east>
+									<west>(0, 1.6)</west>
+								</renderProperties>
+								<drawLayer>1</drawLayer>
+								<gizmoLabel>side bolter 2</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0.0, 0.2)</aimPieOffset>
+								<angleRestricted>(45,135)</angleRestricted>
+								<key>sideSponsonB</key>
+							</li>							
+						</turrets>
+					</li>
+				</upgrades>
+				<ingredients>
+					<Steel>100</Steel>
+					<GW_VehicleCannon>2</GW_VehicleCannon>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+			</li>			
+			<li>
+				<key>SideSponsonUpgrade_Flamer</key>
+				<label>Side flamer</label>
+				<description>The Rhino’s side flamers are mounted short-range weapons that project streams of fire along the vehicle’s flanks, clearing infantry and obstacles while advancing through enemy lines.</description>
+				<icon>Things/Vehicles/PredatorAndRhino/Sponsons/Sponson_Flammer</icon>
+				<work>5000</work>
+				<gridCoordinate>(20, 10)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				<disableIfUpgradeNodesEnabled>
+					<li>SideSponsonUpgrade_Bolter</li>
+					<li>SideSponsonUpgrade_Laser</li>
+				</disableIfUpgradeNodesEnabled>
+				
+				<prerequisiteNodes>
+					<li>SponsonPlatform</li>
+				</prerequisiteNodes>
+				<upgrades>
+					<li Class="Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_AOD_PredatorRhino_SponsonFlamer</turretDef>
+								<renderProperties>
+									<north>(-1.7, -0.2)</north>
+									<south>(1.7, -0.2)</south>
+									<east>(0, 1.6)</east>
+									<west>(0, -1.3)</west>
+								</renderProperties>
+								<drawLayer>1</drawLayer>
+								<gizmoLabel>side flamer 1</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0.0, 0.2)</aimPieOffset>
+								<angleRestricted>(-135,-45)</angleRestricted>
+								<key>sideSponsonA</key>
+							</li>
+							<li>
+								<turretDef>GW_AOD_PredatorRhino_SponsonFlamer</turretDef>
+								<renderProperties>
+									<north>(1.7, -0.2)</north>									
+									<south>(-1.7, -0.2)</south>
+									<east>(0, -1.3)</east>
+									<west>(0, 1.6)</west>
+								</renderProperties>
+								<drawLayer>1</drawLayer>
+								<gizmoLabel>side flamer 2</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0.0, 0.2)</aimPieOffset>
+								<angleRestricted>(45,135)</angleRestricted>
+								<key>sideSponsonB</key>
+							</li>							
+						</turrets>
+					</li>
+				</upgrades>
+				<ingredients>
+					<Steel>100</Steel>
+					<GW_VehicleCannon>2</GW_VehicleCannon>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+			</li>
+			<li>
+				<key>SideSponsonUpgrade_Laser</key>
+				<label>Side lascannons</label>
+				<description>The Rhino’s side lascannons are powerful, turret-mounted energy weapons, designed to strike heavily armored targets and fortified positions with precision from either side of the vehicle.</description>
+				<icon>Things/Vehicles/PredatorAndRhino/Sponsons/Camera_Sponson</icon>
+				<work>5000</work>
+				<gridCoordinate>(25, 15)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				<disableIfUpgradeNodesEnabled>
+					<li>SideSponsonUpgrade_Bolter</li>
+					<li>SideSponsonUpgrade_Flamer</li>
+				</disableIfUpgradeNodesEnabled>
+				
+				<prerequisiteNodes>
+					<li>SponsonPlatform</li>
+				</prerequisiteNodes>
+				<upgrades>
+					<li Class="Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_AOD_PredatorRhino_SponsonLas</turretDef>
+								<renderProperties>
+									<north>(-1.7, -0.2)</north>
+									<south>(1.7, -0.2)</south>
+									<east>(0, 1.6)</east>
+									<west>(0, -1.3)</west>
+								</renderProperties>
+								<drawLayer>1</drawLayer>
+								<gizmoLabel>side las 1</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0.0, 0.2)</aimPieOffset>
+								<angleRestricted>(-135,-45)</angleRestricted>
+								<key>sideSponsonA</key>
+							</li>
+							<li>
+								<turretDef>GW_AOD_PredatorRhino_SponsonLas</turretDef>
+								<renderProperties>
+									<north>(1.7, -0.2)</north>									
+									<south>(-1.7, -0.2)</south>
+									<east>(0, -1.3)</east>
+									<west>(0, 1.6)</west>
+								</renderProperties>
+								<drawLayer>1</drawLayer>
+								<gizmoLabel>side las 2</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0.0, 0.2)</aimPieOffset>
+								<angleRestricted>(45,135)</angleRestricted>
+								<key>sideSponsonB</key>
+							</li>							
+						</turrets>
+					</li>
+				</upgrades>
+				<ingredients>
+					<Steel>100</Steel>
+					<GW_VehicleCannon>2</GW_VehicleCannon>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+			</li>
+			
+			<li>
+				<key>DozerBlade</key>
+				<label>Dozer blade</label>
+				<description>Adds dozer blades to the front of the vehicle. increase front armor health and collision damage.</description>
+				
+				<icon>Things/Vehicles/PredatorAndRhino/DozerBlade/DozerBlade_east</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>10</HP_Ceramite>
+				</ingredients>
+				
+				<gridCoordinate>(5, 5)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<graphicOverlays>
+					<li>
+						<graphicData>
+							<texPath>Things/Vehicles/PredatorAndRhino/DozerBlade/DozerBlade</texPath>
+							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+							<drawOffset>(0,0,0)</drawOffset>
+							<drawSize>(5,5)</drawSize>
+							<layer>1</layer>
+							<shaderType>CutoutComplexPattern</shaderType>
+						</graphicData>
+					</li>
+				</graphicOverlays>
+				
+				<upgrades>
+					<li Class="Vehicles.StatUpgrade">
+						<vehicleStats>
+							<li>
+								<def>Mass</def>
+								<value>100</value>
+							</li>
+						</vehicleStats>
+					</li>
+					<li Class="Vehicles.VehicleUpgrade">
+						<health>
+							<li>
+								<key>FrontArmorPlating</key>
+								<value>200</value>
+							</li>
+						</health>
+						<armor>
+							<li>
+								<key>FrontArmorPlating</key>
+								<statModifiers>
+									<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+									<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+								</statModifiers>
+							</li>
+						</armor>
+					</li>
+				</upgrades>
+			</li>
+			<li>
+				<key>ImprovedArmor</key>
+				<label>Improved Armor</label>
+				<description>Increased inner and platings and armor. Blunt &amp; Sharp armor + weight increase.</description>
+				
+				<icon>Things/Vehicles/PredatorAndRhino/ArmorUpgrades/Armor_Chassis_east</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>100</HP_Ceramite>
+				</ingredients>
+				
+				<gridCoordinate>(10, 5)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<graphicOverlays>
+					<li>
+						<graphicData>
+							<texPath>Things/Vehicles/PredatorAndRhino/ArmorUpgrades/Armor_Chassis</texPath>
+							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+							<drawOffset>(0,0,0)</drawOffset>
+							<drawSize>(5,5)</drawSize>
+							<layer>1</layer>
+							<shaderType>CutoutComplexPattern</shaderType>
+						</graphicData>
+					</li>
+				</graphicOverlays>
+				
+				<upgrades>
+					<li Class="Vehicles.StatUpgrade">
+						<stats>
+							<li>
+								<def>ArmorRating_Blunt</def>
+								<value>0.25</value>
+							</li>
+							<li>
+								<def>ArmorRating_Sharp</def>
+								<value>0.25</value>
+							</li>
+						</stats>
+						<vehicleStats>
+							<li MayRequire="oskarpotocki.vanillavehiclesexpanded">
+								<def>AccelerationRate</def>
+								<value>-0.03</value>
+							</li>
+							<li>
+								<def>Mass</def>
+								<value>25</value>
+							</li>
+							<li>
+								<def>MoveSpeed</def>
+								<value>-1</value>
+							</li>
+						</vehicleStats>
+					</li>
+				</upgrades>
+			</li>
+			<li>
+				<key>ImprovedTrack</key>
+				<label>Improved Track</label>
+				<description>Adds rubber-like pads to the tracks of the vehicle, increasing road speed.</description>
+				
+				<icon>Things/Vehicles/PredatorAndRhino/ArmorUpgrades/Armor_Chassis_east</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>100</HP_Ceramite>
+				</ingredients>
+				
+				<gridCoordinate>(15, 5)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>				
+				
+				<upgrades>
+					<li Class="Vehicles.StatUpgrade">
+						<statCategories>
+							<li>
+								<def>OffRoadMultiplier</def>
+								<value>0.5</value>
+								<type>Add</type>
+							</li>
+							<li>
+								<def>WinterCostMultiplier</def>
+								<value>1</value>
+								<type>Add</type>
+							</li>
+							<li>
+								<def>WorldSpeedMultiplier</def>
+								<value>0.5</value>
+								<type>Add</type>
+							</li>
+						</statCategories>
+					</li>
+				</upgrades>
+			</li>
+			<li>
+				<key>ImprovedCargo</key>
+				<label>Improved Cargo</label>
+				<description>By removing every non-essential bit inside the vehicle, extra cargo capacity has been found.</description>
+				
+				<icon>Things/Building/Furniture/ShelfSmall_south</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+				
+				<gridCoordinate>(5, 10)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<upgrades>
+					<li Class="Vehicles.StatUpgrade">
+						<vehicleStats>
+							<li>
+								<def>CargoCapacity</def>
+								<value>120</value>
+							</li>
+						</vehicleStats>
+					</li>
+				</upgrades>
+			</li>
+			<li>
+				<key>ImprovedEngine</key>
+				<label>Improved Engine</label>
+				<description>Fine tunes the vehicles multiple engines to work better to the conditions of this RimWorld’s atmosphere and gravity.</description>
+				
+				<icon>Things/Item/Resource/VehicleParts/Vehicle_Engine</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+				
+				<gridCoordinate>(10, 10)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<upgrades>
+					<li Class="Vehicles.StatUpgrade">
+						<statCategories>
+							<li>
+								<def>FuelConsumptionRate</def>
+								<value>2</value>
+							</li>
+						</statCategories>
+						<vehicleStats>
+							<li MayRequire="oskarpotocki.vanillavehiclesexpanded">
+								<def>AccelerationRate</def>
+								<value>0.03</value>
+							</li>
+							<li>
+								<def>MoveSpeed</def>
+								<value>2</value>
+							</li>
+						</vehicleStats>
+					</li>
+				</upgrades>
+			</li>
+			<li>
+				<key>ImprovedAspiration</key>
+				<label>Improved aspiration</label>
+				<description>Adapted filters and aspiration system to the planetary surface.</description>
+				
+				<icon>Things/Item/Resource/VehicleParts/Vehicle_Exhaust</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+				
+				<gridCoordinate>(15, 10)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<upgrades>
+					<li Class="Vehicles.StatUpgrade">
+						<vehicleStats>
+							<li MayRequire="oskarpotocki.vanillavehiclesexpanded">
+								<def>AccelerationRate</def>
+								<value>0.03</value>
+							</li>
+							<li>
+								<def>MoveSpeed</def>
+								<value>2</value>
+							</li>
+						</vehicleStats>
+					</li>
+				</upgrades>
+			</li>
+		</nodes>
+	</Vehicles.UpgradeTreeDef>
+
+</Defs>

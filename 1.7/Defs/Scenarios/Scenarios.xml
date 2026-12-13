@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>AOD_CrashlandedAngels</defName>
+		<label>Angels in the Ashes</label>
+		<description>Two Space Marines stranded on a hostile world must fight, endure, and hold in the Emperor’s name.</description>
+		<scenario>
+			<name>Angels in the Ashes</name>
+			<summary>Two Space Marines stranded on a hostile world must fight, endure, and hold in the Emperor’s name.</summary>
+			<description>Two scouts of the Adeptus Astartes, cut off from their Chapter after a disastrous orbital assault, crash-land on a hostile frontier world. With their strike cruiser destroyed and no reinforcements inbound, they must hold the Emperor’s light against relentless xenos, heretics, and the crushing environment. Survival is not enough — they must turn this desolate ground into a bastion, or die in His name.</description>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>GW_CrashlandedAngels</factionDef>
+			</playerFaction>
+			<parts>
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+					<def>GW_ConfigurePawnsKindDefs</def>
+					<pawnChoiceCount>2</pawnChoiceCount>
+					<leftBehindPawnKind>GW_CrashlandedAngel_Starter</leftBehindPawnKind>
+					<kindCounts>
+						<li>
+							<kindDef>GW_CrashlandedAngel_Starter</kindDef>
+							<count>2</count>
+							<requiredAtStart>true</requiredAtStart>
+						</li>
+					</kindCounts>
+				</li>
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>DropPods</method>
+				</li>
+				<li Class="ScenPart_ScatterThingsNearPlayerStart">
+					<def>ScatterThingsNearPlayerStart</def>
+					<thingDef>Steel</thingDef>
+					<count>450</count>
+					<allowRoofed>True</allowRoofed>
+				</li>
+				<li Class="ScenPart_ScatterThingsNearPlayerStart">
+					<def>ScatterThingsNearPlayerStart</def>
+					<thingDef>WoodLog</thingDef>
+					<count>300</count>
+					<allowRoofed>True</allowRoofed>
+				</li>
+				<li Class="ScenPart_ScatterThingsAnywhere">
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>ShipChunk</thingDef>
+					<count>3</count>
+				</li>
+				<li Class="ScenPart_ScatterThingsAnywhere">
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>Steel</thingDef>
+					<count>720</count>
+					<allowRoofed>True</allowRoofed>
+				</li>
+				<li Class="ScenPart_ScatterThingsAnywhere">
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>MealSurvivalPack</thingDef>
+					<count>7</count>
+					<allowRoofed>True</allowRoofed>
+				</li>
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>Two scouts of the Adeptus Astartes, cut off from their Chapter after a disastrous orbital assault, crash-land on a hostile frontier world. With their strike cruiser destroyed and no reinforcements inbound, they must hold the Emperor’s light against relentless xenos, heretics, and the crushing environment. Survival is not enough — they must turn this desolate ground into a bastion, or die in His name.</text>
+					<closeSound>GameStartSting</closeSound>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_AOD_Bolter_Gun_Bolter</thingDef>
+					<quality>Excellent</quality>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_AOD_Chainsword</thingDef>
+					<quality>Excellent</quality>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_SM_Scout</thingDef>
+					<count>2</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_SM_ScoutHelmet_A</thingDef>
+					<count>2</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_SM_ScoutShoulderPads_TypeA</thingDef>
+					<count>2</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_SM_ScoutCape</thingDef>
+					<stuff>Cloth</stuff>
+					<count>2</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>FieldMedkit</thingDef>
+					<count>10</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MealSurvivalPack</thingDef>
+					<count>20</count>
+				</li>
+			</parts>
+		</scenario>
+	</ScenarioDef>
+	
+	<!-- <ScenarioDef> -->
+	<!-- <defName>HP_CrashlandedAngels</defName> -->
+	<!-- <label>Crashlanded Angels</label> -->
+	<!-- <description>Due to a cosmic disaster, a group of elite space marines crashes onto a distant and unknown planet. Owing to severe damage to their ship, they are forced to make an emergency landing on the surface of this alien world.\n\nAs cosmic warriors, they find themselves in a situation vastly different from their typical missions. The planet they land on is inhabited by various factions of settlers, indigenous tribes, and wild beasts. Unfortunately, their presence as space invaders immediately triggers hostility from all factions on the planet.With limited resources and incomplete equipment, the marines must survive on this hostile planet.\n\nThey must gather resources, construct shelters, develop technology, and defend themselves against attacks from hostile factions and wild creatures.</description> -->
+	<!-- <scenario> -->
+	<!-- <summary>Two space marines flourish in a hostile world, all factions are persistently hostile, launching raids every 10 days.</summary> -->
+	<!-- <playerFaction> -->
+	<!-- <def>PlayerFaction</def> -->
+	<!-- <factionDef>GW_CrashlandedAngels</factionDef> -->
+	<!-- </playerFaction> -->
+	<!-- <parts> -->
+
+	<!-- <li Class="ScenPart_ConfigPage_ConfigureStartingPawns"> -->
+	<!-- <def>ConfigPage_ConfigureStartingPawns</def> -->
+	<!-- <pawnCount>2</pawnCount> -->
+	<!-- <pawnChoiceCount>5</pawnChoiceCount> -->
+	<!-- </li> -->
+
+
+	<!-- <li Class="ScenPart_PlayerPawnsArriveMethod"> -->
+	<!-- <def>PlayerPawnsArriveMethod</def> -->
+	<!-- <method>DropPods</method> -->
+	<!-- <visible>false</visible> -->
+	<!-- </li> -->
+
+
+
+	<!-- <li Class="ScenPart_StartingThing_Defined"> -->
+	<!-- <def>StartingThing_Defined</def> -->
+	<!-- <thingDef>RelicMedkit</thingDef> -->
+	<!-- <count>2</count> -->
+	<!-- </li> -->
+
+	<!-- <li Class="ScenPart_StartingThing_Defined"> -->
+	<!-- <def>StartingThing_Defined</def> -->
+	<!-- <thingDef>MeleeWeapon_Powersword_GrimWorld</thingDef> -->
+	<!-- <count>1</count> -->
+	<!-- <stuff>HP_Ceramite</stuff> -->
+	<!-- </li> -->
+
+	<!-- <li Class="ScenPart_StartingThing_Defined"> -->
+	<!-- <def>StartingThing_Defined</def> -->
+	<!-- <thingDef>Bolter_Gun_Bolter</thingDef> -->
+	<!-- <count>1</count> -->
+	<!-- </li> -->
+
+
+
+	<!-- <li Class="ScenPart_StartingThing_Defined"> -->
+	<!-- <def>StartingThing_Defined</def> -->
+	<!-- <thingDef>CorpseStarch</thingDef> -->
+	<!-- <count>1000</count> -->
+	<!-- </li> -->
+
+	<!-- <li Class="ScenPart_ScatterThingsNearPlayerStart"> -->
+	<!-- <def>ScatterThingsNearPlayerStart</def> -->
+	<!-- <thingDef>WoodLog</thingDef> -->
+	<!-- <count>500</count> -->
+	<!-- </li> -->
+
+	<!-- <li Class="ScenPart_ScatterThingsNearPlayerStart"> -->
+	<!-- <def>StartingThing_Defined</def> -->
+	<!-- <thingDef>Silver</thingDef> -->
+	<!-- <count>1000</count> -->
+	<!-- </li>    -->
+
+	<!-- <li Class="ScenPart_ScatterThingsNearPlayerStart"> -->
+	<!-- <def>ScatterThingsNearPlayerStart</def> -->
+	<!-- <thingDef>Steel</thingDef> -->
+	<!-- <count>500</count> -->
+	<!-- </li> -->
+
+
+	<!-- <li Class="ScenPart_ScatterThingsAnywhere"> -->
+	<!-- <def>ScatterThingsAnywhere</def> -->
+	<!-- <thingDef>ShipChunk</thingDef> -->
+	<!-- <allowRoofed>false</allowRoofed> -->
+	<!-- <count>10</count> -->
+	<!-- </li> -->
+
+
+	<!-- <li Class="ScenPart_CreateIncident"> -->
+	<!-- <def>CreateIncident</def> -->
+	<!-- <incident>RaidEnemy</incident> -->
+	<!-- <intervalDays>10</intervalDays> -->
+	<!-- <repeat>true</repeat> -->
+	<!-- </li> -->
+
+	<!-- <li Class="ScenPart_GameStartDialog"> -->
+	<!-- <def>GameStartDialog</def> -->
+	<!-- <text>Your squad barely survived a space battle.\nOut of the entire five-man team, only two of you survived.\nYou have to cope.\nFor the Emperor.</text> -->
+	<!-- <closeSound>GameStartSting</closeSound> -->
+	<!-- </li> -->
+	<!-- </parts> -->
+	<!-- </scenario> -->
+	<!-- </ScenarioDef> -->
+
+	<FactionDef ParentName="PlayerFactionBase">
+		<defName>GW_CrashlandedAngels</defName>
+		<label>crashlanded angels</label>
+		<description>A colony of recently crashlanded ultramarines.</description>
+		<isPlayer>true</isPlayer>
+		<basicMemberKind>GW_CrashlandedAngel</basicMemberKind>
+		<pawnSingular>crashlanded angel</pawnSingular>
+		<pawnsPlural>crashlanded angels</pawnsPlural>
+		<techLevel>Industrial</techLevel>
+		<factionNameMaker>NamerFactionOutlander</factionNameMaker>
+		<settlementNameMaker>NamerSettlementOutlander</settlementNameMaker>
+		<allowedCultures><li>Astropolitan</li></allowedCultures>
+		<backstoryFilters>
+			<li>
+				<categories>
+					<li>Offworld</li>
+				</categories>
+			</li>
+		</backstoryFilters>
+		<factionIconPath>World/WorldObjects/Expanding/Town</factionIconPath>
+		<startingResearchTags>
+			<li>ClassicStart</li>
+		</startingResearchTags>
+		<startingTechprintsResearchTags>
+			<li>ClassicStart</li>
+			<li>ClassicStartTechprints</li>
+		</startingTechprintsResearchTags>
+		<apparelStuffFilter>
+			<thingDefs>
+				<li>Synthread</li>
+			</thingDefs>
+		</apparelStuffFilter>
+	</FactionDef>
+
+	<PawnKindDef ParentName="BasePlayerPawnKind">
+		<defName>GW_CrashlandedAngel_Starter</defName>
+		<label>crashlanded angel</label>
+		<defaultFactionType>GW_CrashlandedAngels</defaultFactionType>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<fixedGender>Male</fixedGender>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>7~10</range>
+			</li>
+			<li>
+				<skill>Shooting</skill>
+				<range>7~10</range>
+			</li>
+		</skills>
+		<apparelTags>
+			<li>GW_SM_OnSkin</li>
+			<li>GW_Tacticus</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>GW_SM_FibroVest</li>
+		</apparelRequired>
+		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+		<apparelMoney>1000~2000</apparelMoney>
+		<backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
+		<techHediffsChance>0.03</techHediffsChance>
+		<techHediffsMoney>400~800</techHediffsMoney>
+		<techHediffsTags>
+			<li>Advanced</li>
+			<li>ImplantEmpireCommon</li>
+		</techHediffsTags>
+		<techHediffsDisallowTags>
+			<li>PainCauser</li>
+		</techHediffsDisallowTags>
+		<initialResistanceRange>13~21</initialResistanceRange>
+		<modExtensions>
+		</modExtensions>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="BasePlayerPawnKind">
+		<defName>GW_CrashlandedAngel</defName>
+		<label>crashlanded angel</label>
+		<defaultFactionType>GW_CrashlandedAngels</defaultFactionType>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>7~10</range>
+			</li>
+			<li>
+				<skill>Shooting</skill>
+				<range>7~10</range>
+			</li>
+		</skills>
+		<apparelTags>
+			<li>GW_SM_OnSkin</li>
+			<li>GW_Tacticus</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>GW_SM_FibroVest</li>
+		</apparelRequired>
+		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+		<apparelMoney>1000~2000</apparelMoney>
+		<backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
+		<techHediffsChance>0.03</techHediffsChance>
+		<techHediffsMoney>400~800</techHediffsMoney>
+		<techHediffsTags>
+			<li>Advanced</li>
+			<li>ImplantEmpireCommon</li>
+		</techHediffsTags>
+		<techHediffsDisallowTags>
+			<li>PainCauser</li>
+		</techHediffsDisallowTags>
+		<initialResistanceRange>13~21</initialResistanceRange>
+		<modExtensions>
+		</modExtensions>
+	</PawnKindDef>
+</Defs>

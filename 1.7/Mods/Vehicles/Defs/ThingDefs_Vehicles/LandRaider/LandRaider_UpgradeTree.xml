@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Defs>
+
+	<Vehicles.UpgradeTreeDef>
+		<defName>GW_Landraider_UpgradeTree</defName>		 
+		<nodes>
+			<li>
+				<key>RedeemerUpgrade</key>
+				<label>Redeemer</label>
+				<description>The Land Raider Redeemer is a heavily armored transport and assault tank, armed with twin-linked lascannons and a Flamestorm Cannon, built to deliver Space Marines into the thick of battle while blasting foes with fire and firepower.</description>
+				<icon>Things/Vehicles/LandRaider/DualMinigun_Turret</icon>
+				<work>7500</work>
+				<gridCoordinate>(5, 5)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				<disableIfUpgradeNodesEnabled>
+				 <li>CrusaderUpgrade</li>
+				 <li>PhobosUpgrade</li>
+				</disableIfUpgradeNodesEnabled>
+				<upgrades>
+					<li Class = "Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_RedeemerLandRaiderAC_MainTurret</turretDef>
+								<renderProperties>
+							<north>(-0.5, 2)</north>
+							<south>(0.7, -2)</south>
+							<east>(2.4, 1)</east>
+							<west>(-2, -0.1)</west>
+								</renderProperties>
+								<drawLayer>1</drawLayer>
+								<gizmoLabel>Main Turret</gizmoLabel>
+						        <angleRestricted>(-65, 65)</angleRestricted>
+								<aimPieOffset>(0, 1.4)</aimPieOffset>
+								<key>mainTurret</key>
+							</li>
+							<li>
+								<turretDef>GW_Flamestorm_SideTurret</turretDef>
+								<renderProperties>
+                            <north>(-4.5, -1.2)</north>
+                            <south>(4.5, 1)</south>
+                            <east>(-1, 4)</east>
+                            <west>(1, -3.2)</west>
+								</renderProperties>
+								<drawLayer>1</drawLayer>
+								<gizmoLabel>Left Turret</gizmoLabel>
+                                <angleRestricted>(220, 10)</angleRestricted>
+								<aimPieOffset>(0, 1.4)</aimPieOffset>
+                              <key>leftMountedTurret</key>
+							</li>
+							<li>
+								<turretDef>GW_Flamestorm_SideTurret</turretDef>
+								<renderProperties>
+							<north>(4.5, -1.2)</north>
+							<south>(-4.5, 1)</south>
+							<east>(-1, -3.2)</east>
+							<west>(1, 4)</west>
+								</renderProperties>
+								<drawLayer>1</drawLayer>
+								<gizmoLabel>Right Turret</gizmoLabel>
+						        <angleRestricted>(-10, 145)</angleRestricted>
+								<aimPieOffset>(0, 1.4)</aimPieOffset>
+						        <key>rightMountedTurret</key>
+							</li>
+						</turrets>
+					</li>
+					<li Class = "Vehicles.StatUpgrade">
+						<stats>
+							<li>
+								<def>ArmorRating_Blunt</def>
+								<value>0.05</value>
+							</li>
+							<li>
+								<def>ArmorRating_Sharp</def>
+								<value>0.10</value>
+							</li>
+						</stats>
+						<vehicleStats>
+							<li>
+								<def>Mass</def>
+								<value>50</value>
+							</li>
+						</vehicleStats>
+					</li>
+				</upgrades>
+				<ingredients>
+				 <Steel>250</Steel>
+			     <HP_Ceramite>250</HP_Ceramite>
+				 <ComponentIndustrial>10</ComponentIndustrial>
+				 <GW_VehicleCannon>1</GW_VehicleCannon>
+				</ingredients>
+			</li>
+		    <li>
+				<key>CrusaderUpgrade</key>
+				<label>Crusader</label>
+				<description>The Land Raider Crusader is a heavily armored assault transport, equipped with twin-linked lascannons and heavy bolters, designed to carry Space Marines safely into battle while laying down devastating fire.</description>
+				<icon>Things/Vehicles/LandRaider/SideTurret_Flammer</icon>
+				<work>7500</work>
+				<gridCoordinate>(5, 10)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				<disableIfUpgradeNodesEnabled>
+				 <li>RedeemerUpgrade</li>
+				 <li>PhobosUpgrade</li>
+				</disableIfUpgradeNodesEnabled>
+				<upgrades>
+					<li Class = "Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_RedeemerLandRaiderAC_MainTurret</turretDef>
+								<renderProperties>
+							<north>(-0.5, 2)</north>
+							<south>(0.7, -2)</south>
+							<east>(2.4, 1)</east>
+							<west>(-2, -0.1)</west>
+								</renderProperties>
+								<drawLayer>1</drawLayer>
+								<gizmoLabel>Main Turret</gizmoLabel>
+						        <angleRestricted>(-65, 65)</angleRestricted>
+								<aimPieOffset>(0, 1.4)</aimPieOffset>
+								<key>mainTurret</key>
+							</li>
+							<li>
+								<turretDef>GW_LandRaider_Sidebolter</turretDef>
+								<renderProperties>
+                            <north>(-4.5, -1.2)</north>
+                            <south>(4.5, 1)</south>
+                            <east>(-1, 4)</east>
+                            <west>(1, -3.2)</west>
+								</renderProperties>
+								<drawLayer>1</drawLayer>
+								<gizmoLabel>Left Turret</gizmoLabel>
+                                <angleRestricted>(220, 10)</angleRestricted>
+								<aimPieOffset>(0, 1.4)</aimPieOffset>
+                              <key>leftMountedTurret</key>
+							</li>
+							<li>
+								<turretDef>GW_LandRaider_Sidebolter</turretDef>
+								<renderProperties>
+							<north>(4.5, -1.2)</north>
+							<south>(-4.5, 1)</south>
+							<east>(-1, -3.2)</east>
+							<west>(1, 4)</west>
+								</renderProperties>
+								<drawLayer>1</drawLayer>
+								<gizmoLabel>Right Turret</gizmoLabel>
+						        <angleRestricted>(-10, 145)</angleRestricted>
+								<aimPieOffset>(0, 1.4)</aimPieOffset>
+						        <key>rightMountedTurret</key>
+							</li>
+						</turrets>
+					</li>
+					<li Class = "Vehicles.StatUpgrade">
+						<stats>
+							<li>
+								<def>ArmorRating_Blunt</def>
+								<value>0.05</value>
+							</li>
+							<li>
+								<def>ArmorRating_Sharp</def>
+								<value>0.10</value>
+							</li>
+						</stats>
+						<vehicleStats>
+							<li>
+								<def>Mass</def>
+								<value>50</value>
+							</li>
+						</vehicleStats>
+					</li>
+				</upgrades>
+				<ingredients>
+				 <Steel>250</Steel>
+			     <HP_Ceramite>250</HP_Ceramite>
+				 <ComponentIndustrial>10</ComponentIndustrial>
+				 <GW_VehicleCannon>1</GW_VehicleCannon>
+				</ingredients>
+			</li>
+			<li>
+				<key>PhobosUpgrade</key>
+				<label>Phobos</label>
+				<description>The Phobos Land Raider is a anti tank focused variant, equipped with twin-linked lascannons and heavy bolters, optimized for delivering elite Space Marines silently into enemy lines.</description>
+				<icon>Things/Vehicles/LandRaider/DualBolter_Turret</icon>
+				<work>7500</work>
+				<gridCoordinate>(5, 15)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				<disableIfUpgradeNodesEnabled>
+				 <li>RedeemerUpgrade</li>
+				 <li>CrusaderUpgrade</li>
+				</disableIfUpgradeNodesEnabled>
+				<upgrades>
+					<li Class = "Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_LandRaider_twinbolter</turretDef>
+								<renderProperties>
+							<north>(-0.5, 2)</north>
+							<south>(0.7, -2)</south>
+							<east>(2.4, 1)</east>
+							<west>(-2, -0.1)</west>
+								</renderProperties>
+								<drawLayer>1</drawLayer>
+								<gizmoLabel>Main Turret</gizmoLabel>
+						        <angleRestricted>(-65, 65)</angleRestricted>
+								<aimPieOffset>(0, 1.4)</aimPieOffset>
+								<key>mainTurret</key>
+							</li>
+							<li>
+								<turretDef>GW_LandRaider_Lasgun</turretDef>
+								<renderProperties>
+                            <north>(-4.5, -1.2)</north>
+                            <south>(4.5, 1)</south>
+                            <east>(-1, 4)</east>
+                            <west>(1, -3.2)</west>
+								</renderProperties>
+								<drawLayer>1</drawLayer>
+								<gizmoLabel>Left Turret</gizmoLabel>
+                                <angleRestricted>(220, 10)</angleRestricted>
+								<aimPieOffset>(0, 1.4)</aimPieOffset>
+                              <key>leftMountedTurret</key>
+							</li>
+							<li>
+								<turretDef>GW_LandRaider_Lasgun</turretDef>
+								<renderProperties>
+							<north>(4.5, -1.2)</north>
+							<south>(-4.5, 1)</south>
+							<east>(-1, -3.2)</east>
+							<west>(1, 4)</west>
+								</renderProperties>
+								<drawLayer>1</drawLayer>
+								<gizmoLabel>Right Turret</gizmoLabel>
+						        <angleRestricted>(-10, 145)</angleRestricted>
+								<aimPieOffset>(0, 1.4)</aimPieOffset>
+						        <key>rightMountedTurret</key>
+							</li>
+						</turrets>
+					</li>
+				</upgrades>
+				<ingredients>
+				 <Steel>250</Steel>
+			     <HP_Ceramite>250</HP_Ceramite>
+				 <ComponentIndustrial>10</ComponentIndustrial>
+				 <GW_VehicleCannon>1</GW_VehicleCannon>
+				</ingredients>
+			</li>
+			<li>
+				<key>ImprovedCargo</key>
+				<label>Improved Cargo</label>
+				<description>By removing every non-essential bit inside the vehicle, extra cargo capacity has been found.</description>
+				
+				<icon>Things/Building/Furniture/ShelfSmall_south</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+				
+				<gridCoordinate>(10, 5)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<upgrades>
+					<li Class="Vehicles.StatUpgrade">
+						<vehicleStats>
+							<li>
+								<def>CargoCapacity</def>
+								<value>120</value>
+							</li>
+						</vehicleStats>
+					</li>
+				</upgrades>
+			</li>
+			<li>
+				<key>ImprovedEngine</key>
+				<label>Improved Engine</label>
+				<description>Fine tunes the vehicles multiple engines to work better to the conditions of this RimWorld’s atmosphere and gravity.</description>
+				
+				<icon>Things/Item/Resource/VehicleParts/Vehicle_Engine</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+				
+				<gridCoordinate>(15, 5)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<upgrades>
+					<li Class="Vehicles.StatUpgrade">
+						<statCategories>
+							<li>
+								<def>FuelConsumptionRate</def>
+								<value>2</value>
+							</li>
+						</statCategories>
+						<vehicleStats>
+							<li MayRequire="oskarpotocki.vanillavehiclesexpanded">
+								<def>AccelerationRate</def>
+								<value>0.03</value>
+							</li>
+							<li>
+								<def>MoveSpeed</def>
+								<value>2</value>
+							</li>
+						</vehicleStats>
+					</li>
+				</upgrades>
+			</li>
+			<li>
+				<key>ImprovedAspiration</key>
+				<label>Improved aspiration</label>
+				<description>Adapted filters and aspiration system to the planetary surface.</description>
+				
+				<icon>Things/Item/Resource/VehicleParts/Vehicle_Exhaust</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+				
+				<gridCoordinate>(10, 10)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<upgrades>
+					<li Class="Vehicles.StatUpgrade">
+						<vehicleStats>
+							<li MayRequire="oskarpotocki.vanillavehiclesexpanded">
+								<def>AccelerationRate</def>
+								<value>0.03</value>
+							</li>
+							<li>
+								<def>MoveSpeed</def>
+								<value>2</value>
+							</li>
+						</vehicleStats>
+					</li>
+				</upgrades>
+			</li>
+			<li>
+				<key>ImprovedTrack</key>
+				<label>Improved Track</label>
+				<description>Adds rubber-like pads to the tracks of the vehicle, increasing road speed.</description>
+				
+				<icon>Things/Vehicles/PredatorAndRhino/ArmorUpgrades/Armor_Chassis_east</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>100</HP_Ceramite>
+				</ingredients>
+				
+				<gridCoordinate>(15, 10)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>				
+				
+				<upgrades>
+					<li Class="Vehicles.StatUpgrade">
+						<statCategories>
+							<li>
+								<def>OffRoadMultiplier</def>
+								<value>0.5</value>
+								<type>Add</type>
+							</li>
+							<li>
+								<def>WinterCostMultiplier</def>
+								<value>1</value>
+								<type>Add</type>
+							</li>
+							<li>
+								<def>WorldSpeedMultiplier</def>
+								<value>0.5</value>
+								<type>Add</type>
+							</li>
+						</statCategories>
+					</li>
+				</upgrades>
+			</li>
+			<li>
+				<key>DozerBlade</key>
+				<label>Dozer blade</label>
+				<description>Adds dozer blades to the front of the vehicle. increase front armor health and collision damage.</description>
+				
+				<icon>Things/Vehicles/PredatorAndRhino/DozerBlade/DozerBlade_east</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>10</HP_Ceramite>
+				</ingredients>
+				
+				<gridCoordinate>(10, 15)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>				
+				
+				<upgrades>
+					<li Class="Vehicles.StatUpgrade">
+						<vehicleStats>
+							<li>
+								<def>Mass</def>
+								<value>100</value>
+							</li>
+						</vehicleStats>
+					</li>
+					<li Class="Vehicles.VehicleUpgrade">
+						<health>
+							<li>
+								<key>FrontArmorPlating</key>
+								<value>200</value>
+							</li>
+						</health>
+						<armor>
+							<li>
+								<key>FrontArmorPlating</key>
+								<statModifiers>
+									<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+									<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+								</statModifiers>
+							</li>
+						</armor>
+					</li>
+				</upgrades>
+			</li>
+		</nodes>
+	</Vehicles.UpgradeTreeDef>
+	
+</Defs>

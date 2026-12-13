@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Defs>
+	<Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable">
+		<defName>stormHawkbuild</defName>
+		<label>Stormhawk</label>
+		<description>The Stormhawk Interceptor is a fast and agile Space Marine aircraft, armed with twin-linked assault cannons and optional missiles. It is designed for air-to-ground strikes and rapid battlefield response, providing close air support where the Marines need it. \n\nThe cockpit of the Stormhawk is notably armored and opaque. Instead of a transparent canopy, there is only thick ceramite armor, with the pilot seeing through front-mounted cameras instead. \n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Chemfuel</description>
+		
+		<designationCategory>VF_Vehicles</designationCategory>
+		
+		<graphicData>
+			<texPath>Things/Vehicles/Stormhawk/stormhawk</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(7,7)</drawSize>
+		</graphicData>
+		
+		<rotatable>true</rotatable>
+
+		<statBases>
+			<MaxHitPoints>1000</MaxHitPoints>
+			<WorkToBuild>15000</WorkToBuild>
+			<Flammability>0.3</Flammability>
+		</statBases>
+		
+		<size>(7,7)</size>
+		
+		<researchPrerequisites>
+			<li>GW_ImperialAirMilitaryVehicleResearch</li>
+		</researchPrerequisites>
+		
+		<costList>
+			<Steel>650</Steel>
+			<HP_Ceramite>350</HP_Ceramite>
+			<GW_VehicleCannon>2</GW_VehicleCannon>
+			<GW_JetEngine>2</GW_JetEngine>
+			<GW_VehicleExhaust>4</GW_VehicleExhaust>
+			<GW_VehicleSideTurret>4</GW_VehicleSideTurret>
+			<ComponentIndustrial>25</ComponentIndustrial>
+			<ComponentSpacer>5</ComponentSpacer>
+		</costList>
+		
+		<soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+		<thingToSpawn>stormHawkpawn</thingToSpawn>
+		
+		<constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+	</Vehicles.VehicleBuildDef>
+</Defs>

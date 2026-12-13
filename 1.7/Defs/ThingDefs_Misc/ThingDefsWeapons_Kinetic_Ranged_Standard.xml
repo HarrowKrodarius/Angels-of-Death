@@ -1,0 +1,931 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<!--===== Needle Rifle Projectile =====-->
+  
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_SM_NeedleBullet</defName>
+		<label>needle round</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>25</damageAmountBase>
+			<armorPenetrationBase>0.80</armorPenetrationBase>
+			<speed>90</speed>
+			<stoppingPower>1</stoppingPower>
+		</projectile>
+	</ThingDef>
+	
+	<!--===== Heavy Bolt Pistol Projectile =====-->
+	
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_SM_HeavyBoltPistol_Bullet</defName>
+		<label>heavy bolt pistol round</label>
+		<graphicData>
+			<texPath>Things/Projectiles/Bolter_Projectile</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>25</damageAmountBase>
+			<stoppingPower>1</stoppingPower>
+			<armorPenetrationBase>0.45</armorPenetrationBase>
+			<speed>65</speed>
+		</projectile>
+	</ThingDef>
+
+	<!--Rocket Launcher Rocket-->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_SM_LauncherFrag_Bullet</defName>
+		<label>frag launcher shell</label>
+		<graphicData>
+			<texPath>Things/Projectile/LauncherShot</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<color>(160,160,160)</color>
+			<drawSize>1.4</drawSize>
+		</graphicData>
+		<thingClass>Projectile_Explosive</thingClass>
+		<projectile>
+			<damageDef>Bomb</damageDef>
+			<damageAmountBase>60</damageAmountBase>
+			<explosionRadius>4.5</explosionRadius>
+			<stoppingPower>4</stoppingPower>
+			<armorPenetrationBase>0.50</armorPenetrationBase>
+			<speed>40</speed>
+			<arcHeightFactor>0.2</arcHeightFactor>
+			<shadowSize>0.6</shadowSize>
+		</projectile>
+	</ThingDef>
+	
+	<!-- ====================== HP Bolter  ===================== -->
+  <ThingDef ParentName="BaseBullet">
+		<defName>GW_AOD_Bolter_Ammo</defName>
+		<label>Bolter round</label>
+		<graphicData>
+			<texPath>Things/Projectiles/Bolter_Projectile</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>0.7</drawSize>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>20</damageAmountBase>
+			<stoppingPower>0.75</stoppingPower>
+			<armorPenetrationBase>0.45</armorPenetrationBase>
+			<speed>80</speed>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>GW_AOD_Bolter_Gun_Bolter</defName>
+		<label>astartes bolter</label>
+		<description>A fully-automatic boltgun, scaled for use by Space Marines wearing power armor. Standard bolters fire .75-caliber self-propelling explosive rounds, tipped with an armor-piercing head and a mass-reactive fuse. Bolts are designed to embed themselves into the target as deeply as possible, then explode, shredding flesh and bone with shrapnel.\n\nPossession of a single round of Astartes bolter ammunition without permission has been known to warrant execution.</description>
+		<graphicData>
+			<texPath>Things/Weapons/Ranged/Boltgun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<thingCategories>
+         <li>GWBolter</li>
+        </thingCategories>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<researchPrerequisite>GW_Bolters</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>18000</WorkToMake>
+			<Mass>6</Mass>
+			<AccuracyTouch>0.55</AccuracyTouch>
+			<AccuracyShort>0.64</AccuracyShort>
+			<AccuracyMedium>0.55</AccuracyMedium>
+			<AccuracyLong>0.45</AccuracyLong>
+			<RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+			<MarketValue>1200</MarketValue>
+		</statBases>
+		<costList>
+			<Plasteel>50</Plasteel>
+			<ComponentSpacer>1</ComponentSpacer>
+			<HP_Adamantium>40</HP_Adamantium>
+		</costList>
+		<weaponTags>
+			<li>GWBolter</li>
+			<li>GW_SM_Ranged</li>
+			<li>GW_SM_ScoutBolter</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>HPRanged</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_AOD_Bolter_Ammo</defaultProjectile>
+				<warmupTime>0.8</warmupTime>
+				<range>30</range>
+				<ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+				<burstShotCount>4</burstShotCount>
+				<soundCast>GW_Heavy_Bolt_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>8</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+
+	<!--===== Bolt Pistol =====-->
+	
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>GW_AOD_Gun_BoltPistol</defName>
+		<label>Bolt Pistol (Astartes)</label>
+		<description>A semi-automatic pistol firing smaller, but still powerful bolts. A common sidearm of Space Marines.</description>
+		<possessionCount>1</possessionCount>
+		<graphicData>
+			<drawSize>1.5</drawSize>
+			<graphicClass>Graphic_Single</graphicClass>
+			<texPath>Things/Weapons/Ranged/GW_AOD_BoltPistol</texPath>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<soundInteract>Interact_Autopistol</soundInteract>
+		<thingCategories>
+         <li>GWBolter</li>
+        </thingCategories>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<weaponTags>
+			<li>GWBolter</li>
+			<li>GW_SM_Ranged</li>
+		</weaponTags>
+		<statBases>
+			<WorkToMake>15000</WorkToMake>
+			<Mass>3</Mass>
+			<AccuracyTouch>0.80</AccuracyTouch>
+			<AccuracyShort>0.70</AccuracyShort>
+			<AccuracyMedium>0.35</AccuracyMedium>
+			<AccuracyLong>0.30</AccuracyLong>
+			<RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+			<MarketValue>1000</MarketValue>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>0.20</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>20</Plasteel>
+			<ComponentSpacer>2</ComponentSpacer>
+			<HP_Adamantium>10</HP_Adamantium>
+		</costList>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedGun</unfinishedThingDef>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<skillRequirements>
+				<Crafting>10</Crafting>
+			</skillRequirements>
+			<workSkill>Crafting</workSkill>
+			<displayPriority>430</displayPriority>
+		</recipeMaker>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_SM_HeavyBoltPistol_Bullet</defaultProjectile>
+				<warmupTime>0.4</warmupTime>
+				<range>24</range>
+				<burstShotCount>1</burstShotCount>
+				<soundCast>GW_Heavy_Bolt_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>9</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>grip</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>7</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>5</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+
+	<!-- ====================== ExecutorBoltRifle ===================== -->
+  
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_AOD_Bullet_Executor</defName>
+		<label>executor round</label>
+		<graphicData>
+			<texPath>Things/Projectiles/Bolter_Projectile</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>0.7</drawSize>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>25</damageAmountBase>
+			<stoppingPower>0.42</stoppingPower>
+			<armorPenetrationBase>0.36</armorPenetrationBase>
+			<speed>80</speed>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>GW_AOD_Executor_Bolt_Rifle</defName>
+		<label>Executor bolt rifle</label>
+		<description>An advanced, long-ranged bolter typically used by Heavy Intercessor Squads of Primaris Space Marines. Its scope and extended barrel gives it superior accuracy and precision over other Astartes-grade bolt weapons.\n\nBolt rifles are an innovation of the great Archmagos Belisarius Cawl, who gives his name to the basic Cawl pattern. Compared to older Bolters, these bolt rifles are larger and have a longer barrel.</description>
+		<graphicData>
+			<texPath>Things/Weapons/Ranged/ExecutorBoltRifle</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<thingCategories>
+         <li>GWBolter</li>
+        </thingCategories>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<researchPrerequisite>GW_AdvancedBolters</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>20000</WorkToMake>
+			<Mass>7</Mass>
+			<AccuracyTouch>0.40</AccuracyTouch>
+			<AccuracyShort>0.75</AccuracyShort>
+			<AccuracyMedium>0.80</AccuracyMedium>
+			<AccuracyLong>0.60</AccuracyLong>
+			<RangedWeapon_Cooldown>1.9</RangedWeapon_Cooldown>
+			<MarketValue>1400</MarketValue>
+		</statBases>
+		<costList>
+			<Plasteel>60</Plasteel>
+			<ComponentSpacer>2</ComponentSpacer>
+			<HP_Adamantium>45</HP_Adamantium>
+		</costList>
+		<weaponTags>
+			<li>GWBolter</li>
+			<li>GW_SM_Ranged</li>
+			<li>GW_SM_ScoutSniper</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>HPRanged</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_AOD_Bullet_Executor</defaultProjectile>
+				<warmupTime>0.95</warmupTime>
+				<range>32</range>
+				<ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+				<burstShotCount>2</burstShotCount>
+				<soundCast>HP_Executor_Bolt_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>8</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+
+	<!-- ====================== HeavyBolter  ===================== -->
+	
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_AOD_Bullet_HeavyBolter</defName>
+		<label>bolter round</label>
+		<graphicData>
+			<texPath>Things/Projectiles/Bolter_Projectile</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>30</damageAmountBase>
+			<armorPenetrationBase>0.55</armorPenetrationBase>
+			<stoppingPower>1.2</stoppingPower>
+			<speed>88</speed>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>GW_AOD_HeavyBolter</defName>
+		<label>Executor heavy bolter</label>
+		<description>An advanced version of the Heavy Bolter. It provides superior crowd-control firepower over older Heavy Bolters, filling the role of a light machine gun for Heavy Intercessors.\n\nInnovation is considered tech-heresy by the Adeptus Mechanicus at large. The Primaris Space Marines and their equipment are many such innovations. Belisarius Cawl, however, quietly ignores that rule, and few people would openly voice such accusations at a friend of the Imperial Regent, Roboute Gulliman.</description>
+		<graphicData>
+			<texPath>Things/Weapons/Ranged/HeavyBolter</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<thingCategories>
+         <li>GWBolter</li>
+        </thingCategories>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<researchPrerequisite>GW_AdvancedBolters</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>24000</WorkToMake>
+			<Mass>8</Mass>
+			<AccuracyTouch>0.20</AccuracyTouch>
+			<AccuracyShort>0.30</AccuracyShort>
+			<AccuracyMedium>0.25</AccuracyMedium>
+			<AccuracyLong>0.10</AccuracyLong>
+			<RangedWeapon_Cooldown>2</RangedWeapon_Cooldown>
+			<MarketValue>1600</MarketValue>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.20</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>80</Plasteel>
+			<ComponentSpacer>3</ComponentSpacer>
+			<HP_Adamantium>45</HP_Adamantium>
+		</costList>
+		<weaponTags>
+			<li>GWBolter</li>
+			<li>GW_SM_Ranged</li>
+			<li>GW_SM_RangedHeavy</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>HPRanged</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_AOD_Bullet_HeavyBolter</defaultProjectile>
+				<warmupTime>1.6</warmupTime>
+				<range>35</range>
+				<ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+				<burstShotCount>20</burstShotCount>
+				<soundCast>GW_Heavy_Bolt_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>8</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+  
+	<!--===== Astartes Shotgun =====-->
+  
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_AOD_ShotgunBullet</defName>
+		<label>Shotgun Pellet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Shotgun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>9</damageAmountBase>
+			<armorPenetrationBase>0.15</armorPenetrationBase>
+			<speed>65</speed>
+			<stoppingPower>0.18</stoppingPower>
+		</projectile>
+	</ThingDef>
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_AOD_DW_ShotgunBullet</defName>
+		<label>Shotgun Slug</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Shotgun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Blunt</damageDef>
+			<damageAmountBase>30</damageAmountBase>
+			<armorPenetrationBase>1</armorPenetrationBase>
+			<speed>65</speed>
+			<stoppingPower>1</stoppingPower>
+		</projectile>
+	</ThingDef>
+  
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>GW_AOD_AstartesShotgun</defName>
+		<label>astartes pattern shotgun</label>
+		<description>A pump-action shotgun, built for use by Space Marines. Not typically used by most Marines, they can sometimes be found in the hands of Scout Marines who expect close-combat with the enemy - or a certain lone Sternguard Veteran fighting on Graia.</description>
+		<graphicData>
+			<texPath>Things/Weapons/Ranged/AstartesShotgun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<researchPrerequisite>GW_Bolters</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>20000</WorkToMake>
+			<Mass>5</Mass>
+			<AccuracyTouch>0.75</AccuracyTouch>
+			<AccuracyShort>0.50</AccuracyShort>
+			<AccuracyMedium>0.40</AccuracyMedium>
+			<AccuracyLong>0.20</AccuracyLong>
+			<RangedWeapon_Cooldown>2.0</RangedWeapon_Cooldown>
+			<MarketValue>900</MarketValue>
+		</statBases>
+		<costList>
+			<Plasteel>30</Plasteel>
+			<ComponentIndustrial>5</ComponentIndustrial>
+			<HP_Adamantium>20</HP_Adamantium>
+		</costList>
+		<weaponTags>
+			
+			<li>GW_SM_Ranged</li>
+			<li>GW_SM_ScoutShotgun</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>HPRanged</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_AOD_ShotgunBullet</defaultProjectile>
+				<warmupTime>0.80</warmupTime>
+				<range>16</range>
+				<burstShotCount>6</burstShotCount>
+				<ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+				<soundCast>Shot_Shotgun</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>10</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>GW_AOD_DeathwatchShotgun</defName>
+		<label>deathwatch pattern shotgun</label>
+		<description>The Deathwatch-pattern shotgun fires a single, massive slug projectile, delivering tremendous stopping power in a single shot, ideal for penetrating armor or taking down tough targets at close range.</description>
+		<graphicData>
+			<texPath>Things/Weapons/Ranged/DeathwatchShotgun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<researchPrerequisite>GW_Bolters</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>24000</WorkToMake>
+			<Mass>4.5</Mass>
+			<AccuracyTouch>0.80</AccuracyTouch>
+			<AccuracyShort>0.45</AccuracyShort>
+			<AccuracyMedium>0.35</AccuracyMedium>
+			<AccuracyLong>0.20</AccuracyLong>
+			<RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+			<MarketValue>1000</MarketValue>
+		</statBases>
+		<costList>
+			<Plasteel>45</Plasteel>
+			<ComponentSpacer>1</ComponentSpacer>
+			<HP_Adamantium>25</HP_Adamantium>
+		</costList>
+		<weaponTags>
+			
+			<li>GW_SM_Ranged</li>
+			<li>GW_SM_ScoutShotgun</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>HPRanged</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_AOD_DW_ShotgunBullet</defaultProjectile>
+				<warmupTime>0.70</warmupTime>
+				<range>14.5</range>
+				<burstShotCount>3</burstShotCount>
+				<ticksBetweenBurstShots>25</ticksBetweenBurstShots>
+				<soundCast>Shot_Shotgun</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>10</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+	
+	<!--===== Sniper Rifle =====-->
+	
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>GW_AOD_SniperRifle</defName>
+		<label>ultra pattern sniper rifle</label>
+		<description>A heavy, integrally-suppressed sniper rifle, used by Space Marines of the Deathwatch for long-range combat. Properly designated as the Mark IX sniper rifle, this weapon fires needles at the enemy, propelled by an invisible laser. The same laser also punches a tiny hole in the target’s armor, allowing the needle through.\n\nFlashless and almost completely silent, needle weapons are a favorite of assassins, snipers, and other distinguishing shooters. The needles are normally made of crystallized chemicals, allowing for non-lethal capture and near-traceless assassination, but due to necessity, the needles used here are solid materials.</description>
+		<graphicData>
+			<texPath>Things/Weapons/Ranged/SniperRifle</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.7</drawSize>
+		</graphicData>
+		<uiIconScale>0.7</uiIconScale>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<researchPrerequisite>GW_AdvancedBolters</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>24000</WorkToMake>
+			<Mass>6.5</Mass>
+			<AccuracyTouch>0.30</AccuracyTouch>
+			<AccuracyShort>0.30</AccuracyShort>
+			<AccuracyMedium>0.90</AccuracyMedium>
+			<AccuracyLong>0.95</AccuracyLong>
+			<RangedWeapon_Cooldown>2</RangedWeapon_Cooldown>
+			<MarketValue>1200</MarketValue>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.10</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>60</Plasteel>
+			<ComponentSpacer>2</ComponentSpacer>
+			<HP_Adamantium>45</HP_Adamantium>
+		</costList>
+		<weaponTags>
+			
+			<li>GW_SM_Ranged</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>HPRanged</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_SM_NeedleBullet</defaultProjectile>
+				<warmupTime>2.1</warmupTime>
+				<range>45</range>
+				<soundCast>GW_Heavy_Bolt_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>9</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+	
+	<!--===== Heavy Bolt Pistol =====-->
+	
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>GW_AOD_HeavyBoltPistol</defName>
+		<label>heavy bolt pistol</label>
+		<description>A larger, heavier, and more powerful version of the Bolt Pistol, built for use by Reiver and Assault Intercessor squads of Primaris Space Marines.\n\nPrimaris Space Marines are taller, stronger, and tougher than their Firstborn equivalents, but their younger age causes them to lack experience compared to the battle-hardened veterans.</description>
+		<graphicData>
+			<texPath>Things/Weapons/Ranged/HeavyBoltPistol</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<thingCategories>
+         <li>GWBolter</li>
+        </thingCategories>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<researchPrerequisite>GW_AdvancedBolters</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>30000</WorkToMake>
+			<Mass>3.5</Mass>
+			<AccuracyTouch>0.70</AccuracyTouch>
+			<AccuracyShort>0.65</AccuracyShort>
+			<AccuracyMedium>0.30</AccuracyMedium>
+			<AccuracyLong>0.25</AccuracyLong>
+			<RangedWeapon_Cooldown>1.05</RangedWeapon_Cooldown>
+			<MarketValue>1100</MarketValue>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>0.10</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>25</Plasteel>
+			<ComponentIndustrial>6</ComponentIndustrial>
+			<HP_Adamantium>12</HP_Adamantium>
+		</costList>
+		<weaponTags>
+			<li>GWBolter</li>
+			<li>GW_SM_Ranged</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>HPRanged</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_SM_HeavyBoltPistol_Bullet</defaultProjectile>
+				<warmupTime>0.45</warmupTime>
+				<range>24</range>
+				<ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+				<burstShotCount>1</burstShotCount>
+				<soundCast>GW_Heavy_Bolt_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>8</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+
+	<!--Rocket Launcher-->
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>GW_AOD_RocketLauncher</defName>
+		<label>astartes missile launcher</label>
+		<description>A shoulder-fired rocket launcher of suitable size for Adeptus Astartes use. Suitable for bunker-busting and anti-personnel fighting alike, all one has to do is fire this launcher at the enemy, and heresy shall be detected no more. \n\nThis design is relatively new, based on the older Soundstrike pattern. Those missile launchers included a missile rack and autoloading arm, which was attached to the Space Marine’s backpack. Every time the Soundstrike launcher was fired, the autoloader would reload the launcher without any action required from the Marine.</description>
+		<graphicData>
+			<texPath>Things/Weapons/Ranged/GW_AOD_RocketLauncher</texPath>
+			<drawSize>1.5</drawSize>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<statBases>
+			<WorkToMake>30000</WorkToMake>
+			<Mass>9</Mass>
+			<RangedWeapon_Cooldown>10</RangedWeapon_Cooldown>
+			<MarketValue>2500</MarketValue>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.30</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Steel>250</Steel>
+			<Plasteel>40</Plasteel>
+			<ComponentIndustrial>4</ComponentIndustrial>
+			<HP_Adamantium>20</HP_Adamantium>
+		</costList>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<recipeMaker>
+			<researchPrerequisite>GW_SM_AstartesMedium</researchPrerequisite>
+			<displayPriority>420</displayPriority>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<skillRequirements>
+				<Crafting>12</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<thingSetMakerTags>
+			<li>RewardStandardQualitySuper</li>
+		</thingSetMakerTags>
+		<weaponTags>
+			
+			<li>GW_SM_Ranged</li>
+		</weaponTags>
+		<tradeTags>
+			<li>HPRanged</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_SM_LauncherFrag_Bullet</defaultProjectile>
+				<forcedMissRadius>2.2</forcedMissRadius>
+				<warmupTime>4</warmupTime>
+				<range>35</range>
+				<burstShotCount>1</burstShotCount>
+				<soundCast>InfernoCannon_Fire</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>10</muzzleFlashScale>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2.5</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+			<li>
+				<label>grip</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2.5</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+</Defs>

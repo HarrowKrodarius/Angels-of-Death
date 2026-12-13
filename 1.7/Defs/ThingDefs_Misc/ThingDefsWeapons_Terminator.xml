@@ -1,0 +1,825 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<!--===== Ranged Weapons =====-->
+		
+	<!--=====Terminator Weapon Base =====-->
+
+	<ThingDef Abstract="true" ParentName="BaseHumanMakeableGun" Name="GW_SM_TermBase">
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker>
+			<displayPriority>420</displayPriority>
+		</recipeMaker>
+		<thingSetMakerTags>
+			<li>RewardStandardQualitySuper</li>
+		</thingSetMakerTags>
+		<tradeTags>
+			<li>HPRanged</li>
+		</tradeTags>
+		<weaponTags>
+			
+			<li>GW_SM_TerminatorRanged</li>
+		</weaponTags>
+	</ThingDef>
+	
+	<!--=====Assualt Cannon =====-->
+	<ThingDef ParentName="BaseBullet">
+      <defName>GW_AOD_Bullet_Assaultcannon</defName>
+      <label>assault cannon round</label>
+      <graphicData>
+              <texPath>Things/Projectile/Bullet_Big</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1</drawSize>
+      </graphicData>
+      <projectile>
+        <damageDef>Bullet</damageDef>
+        <damageAmountBase>20</damageAmountBase>
+        <stoppingPower>0.75</stoppingPower>
+        <armorPenetrationBase>0.25</armorPenetrationBase>
+        <speed>70</speed>
+      </projectile>
+    </ThingDef>
+	<ThingDef ParentName="GW_SM_TermBase">
+		<defName>GW_AOD_Gun_AssualtCannon</defName>
+		<label>Assault cannon</label>
+		<description>A six-barrelled, self-loading rotary autocannon for Space Marine Terminators. An iteration on older rotary cannons, its high power and blistering rate of fire allows it to chew up enemy infantry and light armored vehicles alike.\n\nAssault cannons are also found on Astra Militarum Sentinel walkers and Adeptus Astartes vehicles such as the Dreadnought walker, the Land Raider Crusader tank, and the Razorback APC.</description>
+		<modExtensions>
+			<li Class="VEF.Things.ThingDefExtension">
+				<weaponDraftedDrawOffsets>
+					<north>
+						<angleOffset>-60</angleOffset>
+					</north>
+					<east>
+						<angleOffset>-60</angleOffset>
+					</east>
+					<south>
+						<angleOffset>-60</angleOffset>
+					</south>
+					<west>
+						<angleOffset>60</angleOffset>
+					</west>
+				</weaponDraftedDrawOffsets>
+			</li>
+		</modExtensions>
+		<graphicData>
+			<texPath>Things/Weapons/Terminator/AssaultCannon</texPath>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<researchPrerequisite>GW_SM_AstartesHeavy</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>30000</WorkToMake>
+			<MarketValue>1000</MarketValue>
+			<Mass>10</Mass>
+			<AccuracyTouch>0.25</AccuracyTouch>
+			<AccuracyShort>0.40</AccuracyShort>
+			<AccuracyMedium>0.35</AccuracyMedium>
+			<AccuracyLong>0.15</AccuracyLong>
+			<RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown>
+			<MarketValue>1800</MarketValue>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.20</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>90</Plasteel>
+			<HP_Adamantium>40</HP_Adamantium>
+			<ComponentSpacer>4</ComponentSpacer>			
+		</costList>
+		<weaponTags>
+			<li>GW_SM_TerminatorRanged</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>HPRanged</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_AOD_Bullet_Assaultcannon</defaultProjectile>
+				<warmupTime>3</warmupTime>
+				<range>30</range>
+				<ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+				<burstShotCount>10</burstShotCount>
+				<soundCast>GW_Heavy_Bolt_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>10</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+	
+	<!--===== Reaper Autocannon =====-->
+	<ThingDef ParentName="BaseBullet">
+      <defName>GW_AOD_Bullet_ReaperAutocannon</defName>
+      <label>autocannon round</label>
+      <graphicData>
+              <texPath>Things/Projectile/Bullet_Big</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.2</drawSize>
+      </graphicData>
+      <projectile>
+        <damageDef>Bomb</damageDef>
+        <damageAmountBase>35</damageAmountBase>
+        <stoppingPower>2</stoppingPower>
+        <armorPenetrationBase>0.4</armorPenetrationBase>
+        <speed>75</speed>
+      </projectile>
+    </ThingDef>
+	<ThingDef ParentName="GW_SM_TermBase">
+		<defName>GW_AOD_Gun_ReaperCannon</defName>
+		<label>reaper autocannon</label>
+		<description>A double-barrelled version of the Autocannon, used by older Space Marine Terminators. Dating back to the Great Crusade, this weapon can still provide high-powered support at surprising range.\n\nThe Adeptus Astartes no longer uses this weapon, having replaced it with the more effective Assault Cannon. However, they can still be found in the hands of Chaos Space Marine Terminators.</description>
+		<modExtensions>
+			<li Class="VEF.Things.ThingDefExtension">
+				<weaponDraftedDrawOffsets>
+					<north>
+						<angleOffset>-60</angleOffset>
+					</north>
+					<east>
+						<angleOffset>-60</angleOffset>
+					</east>
+					<south>
+						<angleOffset>-60</angleOffset>
+					</south>
+					<west>
+						<angleOffset>-60</angleOffset>
+					</west>
+				</weaponDraftedDrawOffsets>
+			</li>
+		</modExtensions>
+		<graphicData>
+			<texPath>Things/Weapons/Terminator/ReaperAutocannon</texPath>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<researchPrerequisite>GW_SM_AstartesHeavy</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>30000</WorkToMake>
+			<Mass>22</Mass>
+			<AccuracyTouch>0.35</AccuracyTouch>
+			<AccuracyShort>0.70</AccuracyShort>
+			<AccuracyMedium>0.60</AccuracyMedium>
+			<AccuracyLong>0.55</AccuracyLong>
+			<RangedWeapon_Cooldown>4.0</RangedWeapon_Cooldown>
+			<MarketValue>2000</MarketValue>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.30</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>90</Plasteel>
+			<ComponentSpacer>4</ComponentSpacer>
+			<ComponentIndustrial>1</ComponentIndustrial>
+			<HP_Adamantium>25</HP_Adamantium>
+		</costList>
+		<weaponTags>
+			<li>GW_SM_TerminatorRanged</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>HPRanged</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_AOD_Bullet_ReaperAutocannon</defaultProjectile>
+				<warmupTime>4.5</warmupTime>
+				<range>35.5</range>
+				<ticksBetweenBurstShots>16</ticksBetweenBurstShots>
+				<burstShotCount>4</burstShotCount>
+				<soundCast>Shot_Autocannon</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>10</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+	
+	<!--===== Storm Bolter =====-->
+	<ThingDef ParentName="BaseBullet">
+    <defName>GW_AOD_Bullet_StormBolter</defName>
+    <label>bolter round</label>
+    <graphicData>
+      <texPath>Things/Projectiles/Bolter_Projectile</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>20</damageAmountBase>
+      <stoppingPower>.9</stoppingPower>
+	  <armorPenetrationBase>0.55</armorPenetrationBase>
+      <speed>80</speed>
+    </projectile>
+  </ThingDef>
+	<ThingDef ParentName="GW_SM_TermBase">
+		<defName>GW_AOD_Gun_StormBolter</defName>
+		<label>Umbra storm bolter</label>
+		<description>A double-barrel, rapid-fire bolter used by Space Marines. Storm Bolters are surprisingly compact for such a powerful weapon, possessing a blistering rate of fire without compromising the power of every bolt. Its size makes it quick to aim and fire, but causes it to lose out on range compared to standard bolters. \n\nThe Umbra-pattern Storm Bolter is popular with Terminators of the Red Scorpions chapter of the Adeptus Astartes. Other chapters use their own patterns of Storm Bolter, and the Astra Militarum uses Storm Bolter emplacements as a crowd control weapon.</description>
+		<graphicData>
+			<texPath>Things/Weapons/Terminator/StormBolter</texPath>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<thingCategories>
+			<li>GWBolter</li>
+		</thingCategories>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<researchPrerequisite>GW_SM_AstartesHeavy</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>30000</WorkToMake>
+			<Mass>9</Mass>
+			<AccuracyTouch>0.55</AccuracyTouch>
+			<AccuracyShort>0.64</AccuracyShort>
+			<AccuracyMedium>0.55</AccuracyMedium>
+			<AccuracyLong>0.45</AccuracyLong>
+			<RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+			<MarketValue>1800</MarketValue>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.05</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>100</Plasteel>
+			<ComponentSpacer>2</ComponentSpacer>
+			<ComponentIndustrial>1</ComponentIndustrial>
+			<HP_Adamantium>40</HP_Adamantium>
+    	</costList>
+		<weaponTags>
+			<li>GW_SM_TerminatorRanged</li>
+			<li>GWBolter</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>HPRanged</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_AOD_Bullet_StormBolter</defaultProjectile>
+				<warmupTime>2</warmupTime>
+				<range>28</range>
+				<ticksBetweenBurstShots>20</ticksBetweenBurstShots>
+				<burstShotCount>6</burstShotCount>
+				<soundCast>GW_Heavy_Bolt_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>10</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+				<li>Blunt</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+				<li>Blunt</li>
+				<li>Poke</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+	
+	<!--===== Plasma Cannon =====-->
+	<ThingDef ParentName="BaseBullet">
+        <defName>GW_AOD_Bullet_Plasma_CannonShot</defName>
+        <label>plasma shot</label>
+        <graphicData>
+            <texPath>Things/Projectiles/Plasma_Projectile</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1.5</drawSize>
+        </graphicData>
+        <thingClass>Projectile_Explosive</thingClass>
+        <projectile>
+            <damageDef>Vaporize</damageDef>
+            <damageAmountBase>50</damageAmountBase>
+            <stoppingPower>2.5</stoppingPower>
+            <explosionRadius>2.4</explosionRadius>
+            <armorPenetrationBase>0.85</armorPenetrationBase>
+            <speed>120</speed>
+			<explosionEffect>GW_PlasmaEffecter</explosionEffect>
+        </projectile>
+    </ThingDef>
+	<ThingDef ParentName="GW_SM_TermBase">
+		<defName>GW_AOD_Gun_PlasmaCannon</defName>
+		<label>terminator plasma cannon</label>
+		<description>An Astartes plasma cannon adjusted for the gauntlets of Terminator Armor. Performance is similar to the standard pattern - similarly devastating, that is. \n\nWhile normal Space Marines typically dominate the enemy with speed and ferocity, a squad of Terminators can thoroughly crush opposing forces at a steady pace, leaving behind only mangled corpses and burned-out vehicles.</description>
+		<modExtensions>
+			<li Class="VEF.Things.ThingDefExtension">
+				<weaponDraftedDrawOffsets>
+					<north>
+						<angleOffset>-60</angleOffset>
+					</north>
+					<east>
+						<angleOffset>-60</angleOffset>
+					</east>
+					<south>
+						<angleOffset>-60</angleOffset>
+					</south>
+					<west>
+						<angleOffset>-60</angleOffset>
+					</west>
+				</weaponDraftedDrawOffsets>
+			</li>
+		</modExtensions>
+		<graphicData>
+			<texPath>Things/Weapons/Terminator/PlasmaCannon</texPath>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<researchPrerequisite>GW_SM_AstartesHeavy</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>30000</WorkToMake>
+			<Mass>14</Mass>
+			<AccuracyTouch>0.70</AccuracyTouch>
+			<AccuracyShort>0.90</AccuracyShort>
+			<AccuracyMedium>0.75</AccuracyMedium>
+			<AccuracyLong>0.45</AccuracyLong>
+			<RangedWeapon_Cooldown>2.2</RangedWeapon_Cooldown>
+		</statBases>
+		<costList>
+			<Plasteel>60</Plasteel>
+			<ComponentSpacer>5</ComponentSpacer>
+			<HP_Adamantium>25</HP_Adamantium>
+		</costList>
+		<weaponTags>
+			<li>GW_SM_TerminatorRanged</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>HPRanged</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_AOD_Bullet_Plasma_CannonShot</defaultProjectile>
+				<warmupTime>2.2</warmupTime>
+				<range>35</range>
+				<ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+				<burstShotCount>1</burstShotCount>
+				<forcedMissRadius>2.9</forcedMissRadius>
+				<soundCast>GW_Plasma_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>10</muzzleFlashScale>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+				<li>Blunt</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+				<li>Blunt</li>
+				<li>Poke</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+	
+	<!--===== Astartes Plasma Cannon =====-->
+	
+	<ThingDef ParentName="GW_SM_TermBase">
+		<defName>GW_AOD_Gun_AstartesPlasmaCannon</defName>
+		<label>astartes plasma cannon</label>
+		<description>A hard-hitting plasma weapon used by Devastator Squads of Firstborn Space Marines. Also known as a heavy plasma gun, the larger size of this weapon allows its shots to affect a wider area, as well as being more deadly. \n\nSimilar weapons are found mounted on Imperial vehicles, which have no risk of overheating due to the vehicle’s systems.</description>
+		<modExtensions>
+			<li Class="VEF.Things.ThingDefExtension">
+				<weaponDraftedDrawOffsets>
+					<north>
+						<angleOffset>-60</angleOffset>
+					</north>
+					<east>
+						<angleOffset>-60</angleOffset>
+					</east>
+					<south>
+						<angleOffset>-60</angleOffset>
+					</south>
+					<west>
+						<angleOffset>-60</angleOffset>
+					</west>
+				</weaponDraftedDrawOffsets>
+			</li>
+		</modExtensions>
+		<graphicData>
+			<texPath>Things/Weapons/Ranged/AstartesPlasmaCannon</texPath>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<researchPrerequisite>GW_PlasmaWeapons</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>15</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>26000</WorkToMake>
+			<Mass>8.5</Mass>
+			<AccuracyTouch>0.60</AccuracyTouch>
+			<AccuracyShort>0.80</AccuracyShort>
+			<AccuracyMedium>0.65</AccuracyMedium>
+			<AccuracyLong>0.30</AccuracyLong>
+			<RangedWeapon_Cooldown>2</RangedWeapon_Cooldown>
+			<MarketValue>1300</MarketValue>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.50</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>60</Plasteel>
+			<ComponentSpacer>4</ComponentSpacer>
+			<HP_Ceramite>40</HP_Ceramite>
+		</costList>
+		<weaponTags>
+			<li>GW_SM_TerminatorRanged</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>HPRanged</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_AOD_Bullet_Plasma_CannonShot</defaultProjectile>
+				<warmupTime>1.2</warmupTime>
+				<range>35</range>
+				<ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+				<forcedMissRadius>2.5</forcedMissRadius>
+				<burstShotCount>1</burstShotCount>
+				<soundCast>GW_Plasma_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>10</muzzleFlashScale>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+				<li>Blunt</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+				<li>Blunt</li>
+				<li>Poke</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.0</cooldownTime>
+				<armorPenetration>0.13</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+	
+<!--===== Melee Weapons =====-->
+
+	<!--===== Blunt Weapon Base =====-->
+	
+	<ThingDef Abstract="true" ParentName="BaseMeleeWeapon_Blunt_Quality" Name="GW_SM_TermBluntBase">
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.2</drawSize>
+		</graphicData>
+		<recipeMaker>
+			<researchPrerequisite>GW_SM_AstartesHeavy</researchPrerequisite>
+			<displayPriority>420</displayPriority>
+		</recipeMaker>
+		<thingSetMakerTags>
+			<li>RewardStandardQualitySuper</li>
+		</thingSetMakerTags>
+		<tradeTags>
+			<li>HPMelee</li>
+		</tradeTags>
+		<weaponTags>
+			<li>SpacerMeleeDecent</li>
+			<li>GW_SM_TerminatorMelee</li>
+		</weaponTags>
+	</ThingDef>
+		
+	<!--===== Thunder Hammer 1-H=====-->
+	
+	<ThingDef ParentName="GW_SM_TermBluntBase">
+		<defName>GW_AOD_Term_Thunder1hHammer</defName>
+		<label>terminator thunder hammer</label>
+		<description>A truly towering Thunder Hammer, able to be used only by Space Marine Terminators. Little can withstand an impact from its crushing weight, and the disruptive power field surrounding the hammers head only ensures that. \n\nTerminator Armor increases the wielders strength even further than standard Power Armor does. This enables them to bring extremely powerful weapons to bear, with even greater destructive potential than those of their battle-brothers.</description>
+		<possessionCount>1</possessionCount>
+		<graphicData>
+			<texPath>Things/Weapons/Terminator/ThunderHammerOneHand</texPath>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>1.5</drawSize>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<thingSetMakerTags>
+			<li>RewardStandardQualitySuper</li>
+		</thingSetMakerTags>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<skillRequirements>
+				<Crafting>13</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>30000</WorkToMake>
+			<Mass>5</Mass>
+			<MarketValue>600</MarketValue>
+		</statBases>
+		<relicChance>2</relicChance>
+		<equippedAngleOffset>-65</equippedAngleOffset>
+		<costList>
+			<Plasteel>130</Plasteel>
+			<ComponentSpacer>5</ComponentSpacer>
+			<HP_Adamantium>60</HP_Adamantium>
+		</costList>
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>15</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.15</armorPenetration>
+			</li>
+			<li>
+				<label>head</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+					<power>50</power>
+					<cooldownTime>2.5</cooldownTime>
+				<soundMeleeHit>GW_SM_ThunderHammer</soundMeleeHit>
+				<armorPenetration>0.40</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+	
+	<!--===== Terminator Power Fist =====-->
+	
+	<ThingDef ParentName="GW_SM_TermBluntBase">
+		<defName>GW_AOD_TermPowerFist</defName>
+		<label>terminator power fist</label>
+		<description>A power fist scaled to the size of Terminator Armor. Even a tank would be frightened of the crushing power of this fist. \n\nSome Terminators, Loyalist and Traitor both, also use a similar weapon known as the “chainfist”. It combines the blade of a chainsword with the disruptive field of a power fist to form a very vicious punch.</description>
+		<possessionCount>1</possessionCount>
+		<graphicData>
+			<texPath>Things/Weapons/Terminator/FistWSkull</texPath>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>2.0</drawSize>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<modExtensions>
+			<li Class="VEF.Things.ThingDefExtension">
+				<weaponCarryDrawOffsets>
+					<north>
+						<drawOffset>(0.15,0,-0.18)</drawOffset>
+					</north>
+					<east>
+						<drawOffset>(0,0,-0.18)</drawOffset>
+					</east>
+					<south>
+						<drawOffset>(-0.15,0,-0.18)</drawOffset>
+					</south>
+					<west>
+						<drawOffset>(0,-0.1,-0.18)</drawOffset>
+					</west>
+				</weaponCarryDrawOffsets>
+			</li>
+		</modExtensions>
+		<thingSetMakerTags>
+			<li>RewardStandardQualitySuper</li>
+		</thingSetMakerTags>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>
+			<skillRequirements>
+				<Crafting>13</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>30000</WorkToMake>
+			<Mass>5</Mass>
+			<MarketValue>11000</MarketValue>
+		</statBases>
+		<relicChance>2</relicChance>
+		<costList>
+			<Plasteel>120</Plasteel>
+			<ComponentSpacer>3</ComponentSpacer>
+			<HP_Adamantium>20</HP_Adamantium>
+		</costList>
+		<costStuffCount>105</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<tools>
+			<li>
+				<label>fist</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>50</power>
+				<cooldownTime>3</cooldownTime>
+				<armorPenetration>1.87</armorPenetration>
+			</li>
+			<li>
+				<label>grip</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>30</power>
+				<cooldownTime>1.0</cooldownTime>
+				<armorPenetration>0.57</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+	
+	<!--===== Terminator Power Sword =====-->
+	
+	<ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+		<defName>GW_AOD_TermSword</defName>
+		<label>terminator powersword</label>
+		<description>A giant powersword that can only be wielded by Space Marine Terminators. No infantry armor can hope to withstand a strike from this sword, even other suits of Terminator Armor. \n\nThe traitor Primarchs Perturabo and Angron (of the Iron Warriors and World Eaters respectively) wore custom-built suits of Terminator Armor. Perturabo's armor, “The Logos”, was designed and constructed by him personally, while Angron's armor, the “Armor of Mars”, was actually built by adding systems and materials to the armor of his gladiator-slave days. \n\nThe Arch-Traitor, Horus Lupercal, also wore a unique suit of Terminator Armor - the “Serpent's Scales” - which was decorated with the pelt of an augmented wolf he had slain.</description>
+		<possessionCount>1</possessionCount>
+		<graphicData>
+			<texPath>Things/Weapons/Terminator/TermSword</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.7</drawSize>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<uiIconScale>0.8</uiIconScale>
+		<techLevel>Industrial</techLevel>
+		<thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
+		<weaponTags>
+			<li>SpacerMeleeDecent</li>
+			<li>GW_SM_TerminatorMelee</li>
+		</weaponTags>
+		<tradeTags>
+			<li>HPMelee</li>
+		</tradeTags>
+		<statBases>
+			<WorkToMake>55000</WorkToMake>
+			<Mass>5.5</Mass>
+			<MarketValue>10000</MarketValue>
+		</statBases>
+		<relicChance>2</relicChance>
+		<costList>
+			<Plasteel>95</Plasteel>
+			<ComponentSpacer>4</ComponentSpacer>
+			<HP_Adamantium>35</HP_Adamantium>
+		</costList>
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>14</power>
+				<cooldownTime>2.1</cooldownTime>
+				<armorPenetration>0.16</armorPenetration>
+			</li>
+			<li>
+				<label>edge</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>45</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>2</armorPenetration>
+				<soundMeleeHit>PowerSword</soundMeleeHit>
+				<soundMeleeMiss>Smite</soundMeleeMiss>
+			</li>
+			<li>
+				<label>blade</label>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>50</power>
+				<cooldownTime>2.4</cooldownTime>
+				<armorPenetration>2</armorPenetration>
+				<soundMeleeHit>PowerSword</soundMeleeHit>
+				<soundMeleeMiss>Smite</soundMeleeMiss>
+			</li>
+		</tools>
+		<recipeMaker>
+			<recipeUsers Inherit="False">
+				<li>HP_ImperialFabricationBench</li>
+			</recipeUsers>		
+			<researchPrerequisite>GW_SM_AstartesHeavy</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>16</Crafting>
+			</skillRequirements>
+			<displayPriority>410</displayPriority>
+		</recipeMaker>
+	</ThingDef>
+	
+</Defs>
