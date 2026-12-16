@@ -9,7 +9,7 @@
           <li>
             <grains>
               <li Class="AudioGrain_Folder">
-                <clipPath>Weapons/Boltgun</clipPath>
+                <clipFolderPath>Weapons/Boltgun</clipFolderPath>
               </li>
             </grains>      
             <volumeRange>50~50</volumeRange>      
@@ -26,7 +26,7 @@
           <li>
             <grains>
               <li Class="AudioGrain_Folder">
-                <clipPath>Weapons/Plasmagun</clipPath>
+                <clipFolderPath>Weapons/Plasmagun</clipFolderPath>
               </li>
             </grains>      
             <volumeRange>40~45</volumeRange>      
@@ -43,63 +43,18 @@
           <li>
             <grains>
               <li Class="AudioGrain_Folder">
-                <clipPath>Weapons/Flamer</clipPath>
+                <clipFolderPath>Weapons/Flamer</clipFolderPath>
               </li>
             </grains>      
             <volumeRange>50~50</volumeRange>      
           </li>
         </subSounds>
 	</SoundDef>
-	<SoundDef>
-        <defName>GW_SS_VokiteLight</defName>
-        <context>MapOnly</context>
-        <eventNames />  
-        <maxSimultaneous>10</maxSimultaneous>  
-        <subSounds>
-            <li>
-                <grains>
-                    <li Class="AudioGrain_Folder">
-                        <clipPath>VolkiteCannon</clipPath>
-                    </li>
-                </grains>      
-                <volumeRange>35~35</volumeRange>      
-            </li>
-        </subSounds>
-    </SoundDef>
 
-    <SoundDef>
-        <defName>GW_SS_VokiteMedium</defName>
-        <context>MapOnly</context>
-        <eventNames />  
-        <maxSimultaneous>10</maxSimultaneous>  
-        <subSounds>
-            <li>
-                <grains>
-                    <li Class="AudioGrain_Folder">
-                        <clipPath>VolkiteCannon</clipPath>
-                    </li>
-                </grains>      
-                <volumeRange>35~35</volumeRange>      
-            </li>
-        </subSounds>
-    </SoundDef>
 
-    <SoundDef>
-        <defName>GW_SS_VokiteHeavy</defName>
-        <context>MapOnly</context>
-        <eventNames />  
-        <maxSimultaneous>10</maxSimultaneous>  
-        <subSounds>
-            <li>
-                <grains>
-                    <li Class="AudioGrain_Folder">
-                        <clipPath>VolkiteCannon</clipPath>
-                    </li>
-                </grains>      
-                <volumeRange>40~40</volumeRange>      
-            </li>
-        </subSounds>
-    </SoundDef>
+
+
+
 	<SoundDef>
 		<defName>GW_SM_Grav_Sound</defName>
 		<context>MapOnly</context>
@@ -109,7 +64,7 @@
           <li>
             <grains>
               <li Class="AudioGrain_Folder">
-                <clipPath>Weapons/Graviton</clipPath>
+                <clipFolderPath>Weapons/Graviton</clipFolderPath>
               </li>
             </grains>      
             <volumeRange>40~45</volumeRange>      
@@ -126,7 +81,7 @@
             <li>
                 <grains>
                     <li Class="AudioGrain_Folder">
-                        <clipPath>Weapons/Lascannon</clipPath>
+                        <clipFolderPath>Weapons/Lascannon</clipFolderPath>
                     </li>
                 </grains>      
                 <volumeRange>40~40</volumeRange>      
@@ -144,7 +99,7 @@
             <li>
                 <grains>
                     <li Class="AudioGrain_Folder">
-                        <clipPath>Weapons/LascannonB</clipPath>
+                        <clipFolderPath>Weapons/LascannonB</clipFolderPath>
                     </li>
                 </grains>      
                 <volumeRange>40~40</volumeRange>      

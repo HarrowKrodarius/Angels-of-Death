@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-	<name>Grimworld 40,000 - Angels of Death</name>
-	<author>Clashgore, Odzmang, BlackMarket420, Tittymcswaggy, Alite, Abomination, Epsilon, Maxim, Samael, Con, Eridanus, atxmatt2510</author>
+	<name>GrimWorld 40,000 - Angels of Death [Unofficial Continuation]</name>
+	<author>Harrow Krodarius &amp; Original GrimWorld Team</author>
 	<packageId>HappyPurging.AgeofDarkness</packageId>
 	<modIconPath IgnoreIfNoMatchingField="True">UI/Icons/AngelsofDeathModIcon</modIconPath>
 	<supportedVersions>
@@ -52,15 +52,13 @@
 			</li>
 			<li>
 				<packageId>Grimworld.Framework</packageId>
-				<displayName>GrimWorld 40,000 - Framework</displayName>
-				<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=3119805903</steamWorkshopUrl>
-				<downloadUrl>https://github.com/GrimWorld-40-000/GrimWorld-Framework</downloadUrl>
+				<displayName>GrimWorld 40,000 - Framework [Unofficial Continuation]</displayName>
+				<downloadUrl>https://github.com/HarrowKrodarius/GrimWorld-Framework</downloadUrl>
 			</li>
 			<li>
 				<packageId>Grimworld.Core</packageId>
-				<displayName>Grimworld 40,000 - Core Imperialis</displayName>
-				<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3018671708</steamWorkshopUrl>
-				<downloadUrl>https://github.com/GrimWorld-40-000/Core-Imperialis</downloadUrl>
+				<displayName>GrimWorld 40,000 - Core Imperialis [Unofficial Continuation]</displayName>
+				<downloadUrl>https://github.com/HarrowKrodarius/Core-Imperialis</downloadUrl>
 		</li>
 		</v1.7>
 	</modDependenciesByVersion>
@@ -71,6 +69,15 @@
 	</loadAfter>
 
 	<description>
+Unofficial continuation of GrimWorld 40,000 - Angels of Death.
+
+Maintained by Harrow Krodarius, based on the work of the Original GrimWorld Team.
+
+This continuation targets RimWorld 1.7 and requires the maintained GrimWorld Framework and Core Imperialis modules.
+
+The original faction content, equipment and artwork are preserved. Compatibility corrections and shared system maintenance are performed as part of the GrimWorld collection restoration.
+
+Original description:
 "They shall be my finest warriors, these men who give of themselves to me. Like clay I shall mould them and in the furnace of war I shall forge them. They shall be of iron will and steely sinew. In great armour I shall clad them and with the mightiest weapons shall they be armed. They will be untouched by plague or disease; no sickness shall blight them. They shall have such tactics, strategies and machines that no foe will best them in battle. They are my bulwark against the Terror. They are the Defenders of Humanity. They are my Space Marines...and they shall know no fear."
-	</description>
+</description>
 </ModMetaData>
