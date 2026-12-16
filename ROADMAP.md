@@ -73,7 +73,7 @@ Documentation-only synchronization does not require recompilation of unchanged r
 
 ### Angels of Death Migration
 
-Status: Technical acceptance complete; final integration requirements remain tracked below.
+Status: Phase 01 technical acceptance and staging publication complete; final collection verification remains.
 
 The goal is to restore and validate the existing Angels of Death content using the maintained GrimWorld Framework and Core Imperialis distributions.
 
@@ -336,20 +336,37 @@ Previously accepted Framework functionality does not require full independent re
 - [x] Confirm historical and shared asset preservation.
 - [x] Record deferred validation requirements.
 - [x] Review configured repository remotes.
-- [ ] Verify and stage final acceptance documentation.
-- [ ] Confirm no unintended local assemblies are present.
-- [ ] Commit accepted repository and XML changes.
-- [ ] Verify the intended publication remote.
-- [ ] Publish the accepted development branch where authorized.
-- [ ] Integrate the accepted migration into staging.
-- [ ] Commit reusable runtime diagnostics.
-- [ ] Integrate reusable runtime diagnostics into staging.
-- [ ] Synchronize Framework central documentation.
+- [x] Verify and stage final acceptance documentation.
+- [x] Confirm no unintended local assemblies are present.
+- [x] Commit accepted repository and XML changes.
+- [x] Verify the intended publication remote.
+- [x] Publish the accepted migration through staging.
+- [x] Integrate the accepted migration into staging.
+- [x] Commit reusable runtime diagnostics.
+- [x] Integrate reusable runtime diagnostics into staging.
+- [x] Synchronize Framework central documentation.
 - [ ] Verify final local and remote branch baselines.
-- [ ] Confirm stable main remains unchanged.
+- [x] Confirm stable main remains unchanged.
 - [ ] Begin the agreed development tooling improvement tasks.
 
-The Git integration checklist records remaining integration requirements rather than asserting that unperformed commits or remote operations have succeeded.
+The accepted migration has been integrated and published.
+The historical migration feature branch remains available locally.
+
+| Repository | Accepted baseline |
+| --- | --- |
+| Angels technical migration | `a56ff4f` |
+| Core Imperialis | `ecf6ac7` |
+| Framework runtime baseline | `4aaeb29` |
+| Framework documentation synchronization | `2363d19` |
+| RuntimeTestRunner diagnostics | `e30c227` |
+
+The accepted technical migration remains the reference for
+runtime evidence. Subsequent documentation-only commits do
+not replace that technical acceptance baseline.
+
+Final collection verification remains a separate closing
+requirement. Optional compatibility, historical saves and
+public release requirements remain outstanding.
 
 ---
 

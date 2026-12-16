@@ -47,7 +47,7 @@ This project is not an official continuation endorsed by the original developmen
 | Manual gameplay acceptance | 23/23 passed |
 | Environment integrity | Passed |
 | Technical migration acceptance | Complete within documented scope |
-| Development integration | Subject to final Git integration |
+| Development integration | Accepted migration integrated and published on staging |
 | Public release | Pending collection release readiness |
 
 The standardized Angels of Death module has successfully completed its RimWorld 1.7 technical migration validation using the maintained GrimWorld Framework and Core Imperialis distributions.
