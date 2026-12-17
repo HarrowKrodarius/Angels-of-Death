@@ -1,5 +1,7 @@
 # GrimWorld 40,000 - Angels of Death
 
+For the most up-to-date information regarding migration progress, planned features, compatibility fixes, known issues and upcoming development, please consult the [GrimWorld Development Board](https://github.com/users/HarrowKrodarius/projects/2). The development board is the primary source for current development status across the GrimWorld collection.
+
 ## Unofficial Continuation
 
 Maintained by **Harrow Krodarius**, based on the work of the **Original GrimWorld Team**.
@@ -867,3 +869,11 @@ See [NOTICE.md](NOTICE.md) for attribution and distribution considerations.
 GrimWorld 40,000 - Angels of Death [Unofficial Continuation]
 
 Maintained by Harrow Krodarius, based on the work of the Original GrimWorld Team.
+
+## AI-Assisted Development
+
+AI-assisted tools are used during development, including code analysis, troubleshooting, implementation assistance, documentation and testing.
+
+All changes remain subject to maintainer review and appropriate validation. The maintainer remains responsible for development decisions and published releases.
+
+AI assistance does not alter the ownership or attribution of original contributions.
