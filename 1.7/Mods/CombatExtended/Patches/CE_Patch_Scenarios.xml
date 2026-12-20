@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended: starting ammo for the Angels of Death scenario (GrimWorld Unofficial).
+
+	"Angels in the Ashes" starts with a bolter, but under Combat Extended a bolter needs .75 bolts
+	and the scenario gave none, so the colony could not fire it. This adds 180 standard bolts
+	(5 magazines of 36). Combat Extended's own Angels of Death patch has no scenario patch.
+
+	Loaded only with Combat Extended active (loadFolders: IfModActive CETeam.CombatExtended).
+-->
+<Patch>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ScenarioDef[defName="AOD_CrashlandedAngels"]/scenario/parts/li[thingDef="Ammo_Bolter75_Standard"]</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ScenarioDef[defName="AOD_CrashlandedAngels"]/scenario/parts</xpath>
+			<value>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Ammo_Bolter75_Standard</thingDef>
+					<count>180</count>
+				</li>
+			</value>
+		</nomatch>
+	</Operation>
+
+</Patch>
