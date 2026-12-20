@@ -4,6 +4,9 @@
 
 	<ThingDef Name="GW_CM_DAngelHelmet_Base" ParentName="GW_SM_HelmetBase">
 		<defName>GW_CM_DAngelHelmet_A</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Astartes_ChapterGear</li>
+		</thingCategories>
 		<label>dark angel helmet (a)</label>
 		<description>A Power Armor helmet, decorated in the manner of the Dark Angels chapter of Space Marines. \n\nThe Dark Angels are a secretive lot, and protect one secret above all. They will kill to defend it.</description>
 		<graphicData>
@@ -142,6 +145,9 @@
 	
 	<ThingDef Name="GW_CM_UltramarineHelmet_Base"  ParentName="GW_SM_HelmetBase">
 		<defName>GW_CM_UMHelmet_A</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Astartes_ChapterGear</li>
+		</thingCategories>
 		<label>Ultramarines helmet (a)</label>
 		<description>A Power Armor helmet, decorated in the manner of the Ultramarines chapter of Space Marines. \n\nThe Ultramarines value discipline above all and hold the Codex Astartes in the highest regard. It is, after all, a work of their Primarch - Roboute Guilliman, the Imperial Regent.</description>
 		<graphicData>

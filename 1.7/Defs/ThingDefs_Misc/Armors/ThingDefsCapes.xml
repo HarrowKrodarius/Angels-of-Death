@@ -12,7 +12,7 @@
             <li>Leathery</li>
         </stuffCategories>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_Astartes_Other</li>
+			<li>GW_Apparel_Astartes_Scout</li>
 		</thingCategories>
         <statBases>
             <MaxHitPoints>200</MaxHitPoints>

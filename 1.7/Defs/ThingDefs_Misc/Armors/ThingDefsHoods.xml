@@ -2,7 +2,7 @@
 <Defs>
     <ThingDef Name="GW_SM_HoodBase" ParentName="HatMakeableBase" Abstract="True">
         <thingCategories Inherit="False">
-            <li>GW_Apparel_Astartes_Headgear</li>
+            <li>GW_Apparel_Astartes_Scout</li>
         </thingCategories>
         <possessionCount>1</possessionCount>
         <costStuffCount>50</costStuffCount>

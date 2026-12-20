@@ -109,6 +109,9 @@
 		<!--Scout-->
 	<ThingDef ParentName="GW_SM_ArmorBase">
 		<defName>GW_SM_Scout</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Astartes_Scout</li>
+		</thingCategories>
 		<label>scout armor</label>
         	<description>An enlarged, unpowered suit of carapace armor issued to Scout Marines. While it lacks the protection and other benefits of actual Power Armor, this suit of armor is less restrictive on movement and is quieter to move, making it more suitable for reconnaissance and unconventional warfare.\n\nScout Marines are typically the newest recruits of a Space Marine chapter. The Codex Astartes dictates that the 10th Company of a chapter should consist only of Scout Marines and Vanguard Space Marines.</description>
 		<graphicData>
@@ -170,6 +173,9 @@
 		<!--MKX Reiver-->
 	<ThingDef ParentName="GW_SM_ArmorBase">
         <defName>GW_SM_ReiverArmor</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_Astartes_Reiver</li>
+        </thingCategories>
 		<label>reiver power armor</label>
         	<description>A further modification of Mk X Phobos Power Armor, worn by Reivers of the Primaris Space Marines. This design of armor is so silent that a man would be unaware of a well-trained Reiver behind him until the moment his throat is cut. \n\nReivers are a type of Vanguard Space Marine, specializing in close-quarters guerrilla strikes. They can be upon the enemy before they even notice, hacking them into gory pieces, then disappear just as quickly and silently before an effective response can be made.</description>
 		<graphicData>
@@ -211,6 +217,9 @@
 		<!--MKX Phobos-->
 	<ThingDef ParentName="GW_SM_ArmorBase">
         <defName>GW_SM_PhobosArmor</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_Astartes_Phobos</li>
+        </thingCategories>
 		<label>phobos power armor</label>
         	<description>A suit of Adeptus Astartes power armor of the Mk X Phobos pattern. It is a variant of the mainline Tacticus pattern, trading protection for lighter weight, higher mobility, and silent servomotors.\n\nArmor like this is worn by Primaris Space Marines - specifically Vanguard Infiltrators (tasked with sabotage and communications disruption) and Vanguard Eliminators (who neutralise high-value targets from long range).</description>
 		<graphicData>
@@ -252,6 +261,9 @@
         <!--MKIV-->
 	<ThingDef ParentName="GW_SM_ArmorBase">
         <defName>GW_SM_MaximusArmor</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_Astartes_Maximus</li>
+        </thingCategories>
 		<label>maximus power armor</label>
         	<description>A suit of Power Armor, following the Great Crusade-era Mk IV Maximus pattern. As a medium Power Armor suit, it possesses both average protection and mobility. \n\nThough succeeded by many designs, Maximus armor remains useful in the 41st Millennium, although only a few Chapters of Space Marines can produce it.</description>
 		<graphicData>
@@ -293,6 +305,9 @@
         <!--MKVI-->
 	<ThingDef ParentName="GW_SM_ArmorBase">
         <defName>GW_SM_CorvusArmor</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_Astartes_Corvus</li>
+        </thingCategories>
 		<label>Corvus power armor</label>
         	<description>A suit of Space Marine Power Armor, following the Mk VI Corvus pattern. Developed during the Horus Heresy, this mainline armor strikes a balance between mobility and protection, while also being surprisingly stealthy. \n\nThe armor is named after the Primarch of the Raven Guard legion, Corvus Corax. During the pre-Heresy Scalland Campaign against the Eldar, Raven Guard Space Marines field-tested the armor’s prototypes and helped improve the design - it was they who received the first batches of the finalized armor.</description>
 		<graphicData>
@@ -334,6 +349,9 @@
         <!--MKVII-->
 	<ThingDef ParentName="GW_SM_ArmorBase">
         <defName>GW_SM_AquillaArmor</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_Astartes_Aquila</li>
+        </thingCategories>
 		<label>Aquila power armor</label>
         	<description>Adeptus Astartes Power Armor, of the Mk VII Aquila pattern. Developed in the last days of the Horus Heresy, the Aquilla armor only became widely adopted after the civil war was over. \n\nUp until the Ultima Founding and the subsequent Indomitus Crusade, this was the armor of the typical Space Marine.</description>
 		<graphicData>
@@ -375,6 +393,9 @@
         <!--MKX Tacticus-->
 	<ThingDef ParentName="GW_SM_ArmorBase">
         <defName>GW_SM_TacticusArmor</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_Astartes_Tacticus</li>
+        </thingCategories>
 		<label>Tacticus power armor</label>
         	<description>A suit of middleweight Mk X Tacticus Power Armor. The standard fare for the vast majority of the Primaris Space Marines, it features improved protection over older patterns while retaining mobility. \n\nThe Primarch Roboute Guilliman instructed Archmagos Belisarius Cawl to begin the development of the Primaris Marines in the 31st Millennium, just after the horrors of the Horus Heresy. Ten thousand years later, the two reunited just in time to see the project's completion.</description>
 		<graphicData>
@@ -436,6 +457,9 @@
 		<!--Gravis-->
 	<ThingDef Name="GW_SM_GravisArmorBase" ParentName="GW_SM_ArmorBase">
         <defName>GW_SM_GravisArmor</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_Astartes_Gravis</li>
+        </thingCategories>
 		<label>Gravis power armor (a)</label>
         	<description>A heavyweight suit of Power Armor, of the Mk X Gravis pattern. A cut above standard Tacticus armor, it allows the wearer to take more fire than normal while responding in kind. \n\nThe heavyweight Aggressors, the plasma-wielding Eradicators, and some officers of the Primaris Space Marines all wear this armor. Inceptors, wearing jump-packs, also use this armor to great effect, compensating for lower mobility with the power to leap long distances.</description>
 		<graphicData>
@@ -497,6 +521,9 @@
 		<!--Terminator-->
 	<ThingDef ParentName="GW_SM_ArmorBase">
         <defName>GW_SM_IndomitusTerminatorArmor</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_Astartes_Terminator</li>
+        </thingCategories>
 		<label>Terminator power armor</label>
         	<description>A rare and powerful suit of Power Armor, also known as “Tactical Dreadnought Armor”. Space Marine Terminators are greatly feared, for their thick ceramite-plasteel armor plates can shrug off a great deal of firepower while the Marines respond with heavy weaponry. \n\nThis particular suit is of the Indomitus pattern, the most common version across the Imperium. \n\nWhile it slows down the wearer, some situations call for firepower and durability over maneuverability. Woe betide the foe that faces a Terminator squad in a confined space, such as that of a Space Hulk.</description>
 		<graphicData>
