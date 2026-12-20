@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-	Fix to CE's Predator patch: las projectile speed for the Annihilator turret.
+	Fixes to CE's Predator patch: beam speed for the Annihilator lascannon and the Executioner
+	plasma destroyer (both CE laser beams without a projectile speed; shots were aimed on a bad arc).
 	Loaded only with Vehicle Framework (loadFolders: 1.7/Mods/Vehicles) and applied only with
 	Combat Extended. The module loads after Combat Extended, so these operations see CE's own
 	GrimWorld patches. Full conversions are skipped when the turret already has CE turret data,
@@ -45,6 +46,45 @@
 								</match>
 								<nomatch Class="PatchOperationAdd">
 									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorAnihilator_MainTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+									<value>
+										<shotHeight>1.5</shotHeight>
+									</value>
+								</nomatch>
+							</li>
+						</operations>
+					</match>
+				</li>
+
+				<!--===== GW_PredatorExecutioner_MainTurret: plasma destroyer beam speed (CE laser beam without speed) =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorExecutioner_MainTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<match Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationConditional">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorExecutioner_MainTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/speed</xpath>
+								<match Class="PatchOperationReplace">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorExecutioner_MainTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/speed</xpath>
+									<value>
+										<speed>400</speed>
+									</value>
+								</match>
+								<nomatch Class="PatchOperationAdd">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorExecutioner_MainTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+									<value>
+										<speed>400</speed>
+									</value>
+								</nomatch>
+							</li>
+							<li Class="PatchOperationConditional">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorExecutioner_MainTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/shotHeight</xpath>
+								<match Class="PatchOperationReplace">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorExecutioner_MainTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/shotHeight</xpath>
+									<value>
+										<shotHeight>1.5</shotHeight>
+									</value>
+								</match>
+								<nomatch Class="PatchOperationAdd">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorExecutioner_MainTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
 									<value>
 										<shotHeight>1.5</shotHeight>
 									</value>
