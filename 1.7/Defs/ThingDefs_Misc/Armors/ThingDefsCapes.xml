@@ -11,8 +11,8 @@
             <li>Fabric</li>
             <li>Leathery</li>
         </stuffCategories>
-		<thingCategories>
-			<li>ApparelArmor</li>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Astartes_Other</li>
 		</thingCategories>
         <statBases>
             <MaxHitPoints>200</MaxHitPoints>

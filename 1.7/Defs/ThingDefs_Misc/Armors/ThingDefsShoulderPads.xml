@@ -18,8 +18,8 @@
 			<drawSize>1</drawSize>
 		</graphicData>
 		<uiIconScale>1.0</uiIconScale>
-		<thingCategories>
-			<li>GW_ArmorShoulderPad</li>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Astartes_ShoulderPads</li>
 		</thingCategories>
         <tradeTags>
             <li>HPArmor</li>

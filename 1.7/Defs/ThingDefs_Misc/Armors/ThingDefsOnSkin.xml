@@ -29,8 +29,8 @@
 			<Insulation_Cold>10</Insulation_Cold>
 			<Insulation_Heat>10</Insulation_Heat>
         </statBases>
-		<thingCategories>
-			<li>Apparel</li>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Astartes_Other</li>
 		</thingCategories>
         <tradeTags>
             <li>HPOnSkin</li>

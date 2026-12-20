@@ -28,6 +28,7 @@
 			</li>
         </comps>
         <thingCategories Inherit="False">
+            <li>GW_Apparel_Astartes_Shields</li>
             <li>GW_Shield</li>
         </thingCategories>
 		<stuffCategories Inherit="False" />
@@ -163,6 +164,7 @@
 			</li>
         </comps>
         <thingCategories Inherit="False">
+            <li>GW_Apparel_Astartes_Shields</li>
             <li>GW_Shield</li>
         </thingCategories>
 		<stuffCategories Inherit="False" />		
@@ -271,6 +273,10 @@
 
     <ThingDef ParentName="GWShieldBase">
         <defName>GW_SM_PrimarisShield</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_Astartes_Shields</li>
+            <li>GW_Shield</li>
+        </thingCategories>
         <label>primaris shield</label>
         <description>A Relic Shield, used by Primaris Space Marine Captains. A stronger version of the Storm Shield, it also contains the bones of Imperial martyrs, symbolizing their sacrifice. \n\nThe idea to use them was that of the Imperial Regent, Roboute Guilliman. He intended for the newly-forged Primaris Marines to gain a connection to the long and storied history of the Imperium.
 		\n\n&lt;color=#FFFF00&gt;Parry Stat&lt;/color&gt;\nParry Chance: 3%\nParry Cooldown: 1.5s\nStun Duration: 2s\nDamage Reduction: 50%\nDamage Nullify Chance: 50%\nPose Break duration: 2s\nReflect Damage Chance: 5%\nReflect Multiplier: 100%\nKnockback: No\nReflect Projectile chance: 5%</description>
@@ -370,6 +376,10 @@
 
     <ThingDef ParentName="GWShieldBase">
         <defName>GW_SM_SalamanderShield</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_Astartes_Shields</li>
+            <li>GW_Shield</li>
+        </thingCategories>
         <label>salamander shield</label>
         <description>A modified storm shield bearing the iconography of the Salamanders \n\nThe mighty dragon will always protect the weak, the most important job which Salamanders bear into the battle.
 		\n\n&lt;color=#FFFF00&gt;Parry Stat&lt;/color&gt;\nParry Chance: 20%\nParry Cooldown: 1.5s\nStun Duration: 2s\nDamage Reduction: 50%\nDamage Nullify Chance: 15%\nPose Break duration: 2s\nReflect Damage Chance: 5%\nReflect Multiplier: 100%\nKnockback: No\nReflect Projectile chance: 5%</description>

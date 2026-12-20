@@ -17,8 +17,8 @@
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>1</drawSize>
 		</graphicData>
-		<thingCategories>
-			<li>ApparelArmor</li>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Astartes_Armour</li>
 		</thingCategories>
 		<uiIconScale>1.0</uiIconScale>
         <tradeTags>
