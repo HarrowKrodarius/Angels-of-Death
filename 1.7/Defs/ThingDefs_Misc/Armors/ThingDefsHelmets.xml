@@ -2,7 +2,7 @@
 <Defs>
 	<ThingDef Abstract="true" Name="GW_SM_HelmetBase" ParentName="ArmorHelmetMakeableBase">
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_Astartes_Headgear</li>
+			<li>GW_Apparel_Astartes_Other</li>
 		</thingCategories>
 		<techLevel>Spacer</techLevel>
 		<graphicData>

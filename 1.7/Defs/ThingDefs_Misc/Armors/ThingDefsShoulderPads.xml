@@ -19,7 +19,7 @@
 		</graphicData>
 		<uiIconScale>1.0</uiIconScale>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_Astartes_ShoulderPads</li>
+			<li>GW_Apparel_Astartes_Other</li>
 		</thingCategories>
         <tradeTags>
             <li>HPArmor</li>

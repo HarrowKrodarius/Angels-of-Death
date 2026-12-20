@@ -3,7 +3,7 @@
 	<!--Generic armor base. Every armor will have these things. Only add/change stuff in this if you want every armor to be affected-->
 	<ThingDef Abstract="true" Name="GW_SM_BackpackBase" ParentName="GW_BackpackBase">
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_Astartes_Backpacks</li>
+			<li>GW_Apparel_Astartes_Other</li>
 			<li>GW_Backpacks</li>
 		</thingCategories>
 		<techLevel>Spacer</techLevel>
