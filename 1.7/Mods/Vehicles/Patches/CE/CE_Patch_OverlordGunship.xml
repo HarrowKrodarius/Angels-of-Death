@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Fix to CE's Overlord patch: CE's lascannon round has no projectile speed, so the Overlord
+	lascannon was aimed on a bad arc and missed.
+	Loaded only with Vehicle Framework (loadFolders: 1.7/Mods/Vehicles) and applied only with
+	Combat Extended. The module loads after Combat Extended, so these operations see CE's own
+	GrimWorld patches. Full conversions are skipped when the turret already has CE turret data,
+	and field fixes only set a value (replace or add), so nothing is applied twice if CE fixes
+	its own patch later (GW-053).
+-->
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Combat Extended</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+
+				<!--===== GW_Overlord_Lascannon: las projectile speed =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Overlord_Lascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<match Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationConditional">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Overlord_Lascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/speed</xpath>
+								<match Class="PatchOperationReplace">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Overlord_Lascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/speed</xpath>
+									<value>
+										<speed>400</speed>
+									</value>
+								</match>
+								<nomatch Class="PatchOperationAdd">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Overlord_Lascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+									<value>
+										<speed>400</speed>
+									</value>
+								</nomatch>
+							</li>
+							<li Class="PatchOperationConditional">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Overlord_Lascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/shotHeight</xpath>
+								<match Class="PatchOperationReplace">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Overlord_Lascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/shotHeight</xpath>
+									<value>
+										<shotHeight>1.5</shotHeight>
+									</value>
+								</match>
+								<nomatch Class="PatchOperationAdd">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Overlord_Lascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+									<value>
+										<shotHeight>1.5</shotHeight>
+									</value>
+								</nomatch>
+							</li>
+						</operations>
+					</match>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+</Patch>

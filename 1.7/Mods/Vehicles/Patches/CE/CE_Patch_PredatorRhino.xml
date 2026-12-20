@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended support for the Predator-Rhino. CE ships no patch for this vehicle, so with
+	Vehicle Framework its turrets kept the NonCE ammo that CE removes and could not be reloaded
+	(the storm bolter is also used by the Drop Pod). Values follow CE's Predator and Rhino turrets
+	(CE's own Predator vehicle stats are commented out, so none are added here).
+	Loaded only with Vehicle Framework (loadFolders: 1.7/Mods/Vehicles) and applied only with
+	Combat Extended. The module loads after Combat Extended, so these operations see CE's own
+	GrimWorld patches. Full conversions are skipped when the turret already has CE turret data,
+	and field fixes only set a value (replace or add), so nothing is applied twice if CE fixes
+	its own patch later (GW-053).
+-->
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Combat Extended</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+
+				<!--===== GW_AOD_PredatorRhino_StormBolter: CE conversion (values from CE's GW_Rhino_Main) =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_StormBolter"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_StormBolter"]/projectile</xpath>
+								<value>
+									<projectile>Bullet_Bolter998_Standard</projectile>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_StormBolter"]/reloadTimer</xpath>
+								<value>
+									<reloadTimer>7.8</reloadTimer>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_StormBolter"]/warmUpTimer</xpath>
+								<value>
+									<warmUpTimer>2.3</warmUpTimer>
+								</value>
+							</li>
+							<li Class="PatchOperationRemove">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_StormBolter"]/chargePerAmmoCount</xpath>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_StormBolter"]/genericAmmo</xpath>
+								<value>
+									<genericAmmo>false</genericAmmo>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_StormBolter"]/maxRange</xpath>
+								<value>
+									<maxRange>62</maxRange>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_StormBolter"]/ammunition/thingDefs</xpath>
+								<value>
+									<thingDefs>
+										<li>Ammo_Bolter998_Standard</li>
+										<li>Ammo_Bolter998_MetalStorm</li>
+										<li>Ammo_Bolter998_Kraken</li>
+										<li>Ammo_Bolter998_Inferno</li>
+									</thingDefs>
+								</value>
+							</li>
+							<li Class="PatchOperationAddModExtension">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_StormBolter"]</xpath>
+								<value>
+									<li Class="Vehicles.CETurretDataDefModExtension">
+										<ammoSet>AmmoSet_Bolter998</ammoSet>
+										<shotHeight>1.5</shotHeight>
+										<speed>229</speed>
+										<sway>1.0</sway>
+										<spread>0.01</spread>
+									</li>
+								</value>
+							</li>
+						</operations>
+					</nomatch>
+				</li>
+
+				<!--===== GW_AOD_PredatorRhino_SponsonBolter: CE conversion (values from CE's GW_Predator_HeavyBolter) =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonBolter"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonBolter"]/projectile</xpath>
+								<value>
+									<projectile>Bullet_Bolter998_Standard</projectile>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonBolter"]/reloadTimer</xpath>
+								<value>
+									<reloadTimer>7.8</reloadTimer>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonBolter"]/warmUpTimer</xpath>
+								<value>
+									<warmUpTimer>2.3</warmUpTimer>
+								</value>
+							</li>
+							<li Class="PatchOperationRemove">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonBolter"]/chargePerAmmoCount</xpath>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonBolter"]/genericAmmo</xpath>
+								<value>
+									<genericAmmo>false</genericAmmo>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonBolter"]/maxRange</xpath>
+								<value>
+									<maxRange>62</maxRange>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonBolter"]/ammunition/thingDefs</xpath>
+								<value>
+									<thingDefs>
+										<li>Ammo_Bolter998_Standard</li>
+										<li>Ammo_Bolter998_MetalStorm</li>
+										<li>Ammo_Bolter998_Kraken</li>
+										<li>Ammo_Bolter998_Inferno</li>
+									</thingDefs>
+								</value>
+							</li>
+							<li Class="PatchOperationAddModExtension">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonBolter"]</xpath>
+								<value>
+									<li Class="Vehicles.CETurretDataDefModExtension">
+										<ammoSet>AmmoSet_Bolter998</ammoSet>
+										<shotHeight>1.5</shotHeight>
+										<speed>229</speed>
+										<sway>1.0</sway>
+										<spread>0.01</spread>
+									</li>
+								</value>
+							</li>
+						</operations>
+					</nomatch>
+				</li>
+
+				<!--===== GW_AOD_PredatorRhino_SponsonLas: CE conversion (values from CE's GW_LemanRuss_HullLascannon) =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonLas"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonLas"]/magazineCapacity</xpath>
+								<value>
+									<magazineCapacity>300</magazineCapacity>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonLas"]/genericAmmo</xpath>
+								<value>
+									<genericAmmo>false</genericAmmo>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonLas"]/projectile</xpath>
+								<value>
+									<projectile>Bullet_Lasgun_Cannon</projectile>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonLas"]/maxRange</xpath>
+								<value>
+									<maxRange>75</maxRange>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonLas"]/ammunition/thingDefs</xpath>
+								<value>
+									<thingDefs>
+										<li>Ammo_LasgunPowerPack</li>
+									</thingDefs>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonLas"]/chargePerAmmoCount</xpath>
+								<value>
+									<chargePerAmmoCount>5</chargePerAmmoCount>
+								</value>
+							</li>
+							<li Class="PatchOperationAddModExtension">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AOD_PredatorRhino_SponsonLas"]</xpath>
+								<value>
+									<li Class="Vehicles.CETurretDataDefModExtension">
+										<ammoSet>AmmoSet_Lasgun_Cannon</ammoSet>
+										<shotHeight>1.5</shotHeight>
+										<sway>1.0</sway>
+										<spread>0.01</spread>
+										<speed>400</speed>
+									</li>
+								</value>
+							</li>
+						</operations>
+					</nomatch>
+				</li>
+
+				<!--===== GW_Predator_MainTurret_Rhino: CE conversion (values from CE's GW_Predator_MainTurret) =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Predator_MainTurret_Rhino"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Predator_MainTurret_Rhino"]/projectile</xpath>
+								<value>
+									<projectile>Bullet_57x438mmBofors_HE</projectile>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Predator_MainTurret_Rhino"]/reloadTimer</xpath>
+								<value>
+									<reloadTimer>7.8</reloadTimer>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Predator_MainTurret_Rhino"]/warmUpTimer</xpath>
+								<value>
+									<warmUpTimer>1.3</warmUpTimer>
+								</value>
+							</li>
+							<li Class="PatchOperationRemove">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Predator_MainTurret_Rhino"]/chargePerAmmoCount</xpath>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Predator_MainTurret_Rhino"]/genericAmmo</xpath>
+								<value>
+									<genericAmmo>false</genericAmmo>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Predator_MainTurret_Rhino"]/maxRange</xpath>
+								<value>
+									<maxRange>86</maxRange>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Predator_MainTurret_Rhino"]/fireModes</xpath>
+								<value>
+									<fireModes>
+										<li>
+											<shotsPerBurst>1</shotsPerBurst>
+											<ticksBetweenShots>6</ticksBetweenShots>
+											<ticksBetweenBursts>60</ticksBetweenBursts>
+											<label>Single</label>
+											<texPath>UI/Gizmos/FireRate_Single</texPath>
+										</li>
+										<li>
+											<shotsPerBurst>2</shotsPerBurst>
+											<ticksBetweenShots>6</ticksBetweenShots>
+											<ticksBetweenBursts>60</ticksBetweenBursts>
+											<label>Burst</label>
+											<texPath>UI/Gizmos/FireRate_Burst</texPath>
+										</li>
+										<li>
+											<shotsPerBurst>5</shotsPerBurst>
+											<ticksBetweenShots>6</ticksBetweenShots>
+											<ticksBetweenBursts>60</ticksBetweenBursts>
+											<label>Auto</label>
+											<texPath>UI/Gizmos/FireRate_Auto</texPath>
+										</li>
+									</fireModes>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Predator_MainTurret_Rhino"]/ammunition/thingDefs</xpath>
+								<value>
+									<thingDefs>
+										<li>Ammo_57x438mmBofors_AP</li>
+										<li>Ammo_57x438mmBofors_HE</li>
+										<li>Ammo_57x438mmBofors_HE_TFuzed</li>
+										<li>Ammo_57x438mmBofors_Sabot</li>
+									</thingDefs>
+								</value>
+							</li>
+							<li Class="PatchOperationAddModExtension">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Predator_MainTurret_Rhino"]</xpath>
+								<value>
+									<li Class="Vehicles.CETurretDataDefModExtension">
+										<ammoSet>AmmoSet_57x438mmBofors</ammoSet>
+										<shotHeight>2</shotHeight>
+										<speed>193</speed>
+										<sway>0.75</sway>
+										<spread>0.01</spread>
+									</li>
+								</value>
+							</li>
+						</operations>
+					</nomatch>
+				</li>
+
+				<!--===== GW_BaalPredator_MainTurret_Rhino: CE conversion (values from CE's GW_BaalPredator_MainTurret) =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_BaalPredator_MainTurret_Rhino"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_BaalPredator_MainTurret_Rhino"]/projectile</xpath>
+								<value>
+									<projectile>Bullet_20x102mmNATO_AP</projectile>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_BaalPredator_MainTurret_Rhino"]/reloadTimer</xpath>
+								<value>
+									<reloadTimer>7.2</reloadTimer>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_BaalPredator_MainTurret_Rhino"]/warmUpTimer</xpath>
+								<value>
+									<warmUpTimer>2.8</warmUpTimer>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_BaalPredator_MainTurret_Rhino"]/genericAmmo</xpath>
+								<value>
+									<genericAmmo>false</genericAmmo>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_BaalPredator_MainTurret_Rhino"]/maxRange</xpath>
+								<value>
+									<maxRange>66</maxRange>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_BaalPredator_MainTurret_Rhino"]/ammunition/thingDefs</xpath>
+								<value>
+									<thingDefs>
+										<li>Ammo_20x102mmNATO_AP</li>
+										<li>Ammo_20x102mmNATO_Incendiary</li>
+										<li>Ammo_20x102mmNATO_HE</li>
+										<li>Ammo_20x102mmNATO_Sabot</li>
+									</thingDefs>
+								</value>
+							</li>
+							<li Class="PatchOperationAddModExtension">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_BaalPredator_MainTurret_Rhino"]</xpath>
+								<value>
+									<li Class="Vehicles.CETurretDataDefModExtension">
+										<ammoSet>AmmoSet_20x102mmNATO</ammoSet>
+										<shotHeight>2</shotHeight>
+										<speed>96</speed>
+										<sway>1.0</sway>
+										<spread>0.05</spread>
+									</li>
+								</value>
+							</li>
+						</operations>
+					</nomatch>
+				</li>
+
+				<!--===== GW_PredatorAnihilator_MainTurret_Rhino: CE conversion (values from CE's GW_PredatorAnihilator_MainTurret) =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorAnihilator_MainTurret_Rhino"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorAnihilator_MainTurret_Rhino"]/magazineCapacity</xpath>
+								<value>
+									<magazineCapacity>600</magazineCapacity>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorAnihilator_MainTurret_Rhino"]/genericAmmo</xpath>
+								<value>
+									<genericAmmo>false</genericAmmo>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorAnihilator_MainTurret_Rhino"]/projectile</xpath>
+								<value>
+									<projectile>Bullet_Lasgun_CannonDouble</projectile>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorAnihilator_MainTurret_Rhino"]/maxRange</xpath>
+								<value>
+									<maxRange>75</maxRange>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorAnihilator_MainTurret_Rhino"]/ammunition/thingDefs</xpath>
+								<value>
+									<thingDefs>
+										<li>Ammo_LasgunPowerPack</li>
+									</thingDefs>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorAnihilator_MainTurret_Rhino"]/chargePerAmmoCount</xpath>
+								<value>
+									<chargePerAmmoCount>5</chargePerAmmoCount>
+								</value>
+							</li>
+							<li Class="PatchOperationAddModExtension">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorAnihilator_MainTurret_Rhino"]</xpath>
+								<value>
+									<li Class="Vehicles.CETurretDataDefModExtension">
+										<ammoSet>AmmoSet_Lasgun_CannonDouble</ammoSet>
+										<shotHeight>1.5</shotHeight>
+										<sway>1.0</sway>
+										<spread>0.01</spread>
+										<speed>400</speed>
+									</li>
+								</value>
+							</li>
+						</operations>
+					</nomatch>
+				</li>
+
+				<!--===== GW_PredatorExecutioner_MainTurret_Rhino: CE conversion (values from CE's GW_PredatorExecutioner_MainTurret) =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorExecutioner_MainTurret_Rhino"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorExecutioner_MainTurret_Rhino"]/magazineCapacity</xpath>
+								<value>
+									<magazineCapacity>800</magazineCapacity>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorExecutioner_MainTurret_Rhino"]/genericAmmo</xpath>
+								<value>
+									<genericAmmo>false</genericAmmo>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorExecutioner_MainTurret_Rhino"]/projectile</xpath>
+								<value>
+									<projectile>Bullet_Laser_PlasmaDestroyer</projectile>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorExecutioner_MainTurret_Rhino"]/maxRange</xpath>
+								<value>
+									<maxRange>75</maxRange>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorExecutioner_MainTurret_Rhino"]/ammunition/thingDefs</xpath>
+								<value>
+									<thingDefs>
+										<li>Ammo_PlasmaCanister</li>
+									</thingDefs>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorExecutioner_MainTurret_Rhino"]/chargePerAmmoCount</xpath>
+								<value>
+									<chargePerAmmoCount>50</chargePerAmmoCount>
+								</value>
+							</li>
+							<li Class="PatchOperationAddModExtension">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_PredatorExecutioner_MainTurret_Rhino"]</xpath>
+								<value>
+									<li Class="Vehicles.CETurretDataDefModExtension">
+										<ammoSet>AmmoSet_PlasmaCanister_Destroyer</ammoSet>
+										<shotHeight>1</shotHeight>
+										<sway>0.73</sway>
+										<spread>0.01</spread>
+									</li>
+								</value>
+							</li>
+						</operations>
+					</nomatch>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+</Patch>
