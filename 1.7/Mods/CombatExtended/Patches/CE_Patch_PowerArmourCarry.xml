@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended: carry capacity for Angels of Death power armour (GrimWorld Unofficial).
+
+	Combat Extended's own Angels of Death patch gives these armours bulk and armour values but no
+	CarryWeight/CarryBulk (only the Indomitus Terminator armour gets +100 kg / +80 bulk). A Space Marine
+	without a backpack could then carry almost nothing, so pawn kinds spawned without spare magazines.
+	Values match the Masters of Mankind Legion of the Damned armour: power armour +60 kg / +40 bulk,
+	Gravis +80 kg / +55 bulk. Scout carapace armour is lighter: +30 kg / +20 bulk.
+	Gravis power armour (b) (GW_SM_GravisArmorNeckPlate) inherits from GW_SM_GravisArmor and gets the
+	same values through inheritance.
+
+	Loaded only with Combat Extended active (loadFolders: IfModActive CETeam.CombatExtended).
+	Every value is set conditionally (replace when present, add when missing), so this file stays
+	correct if Combat Extended's own GrimWorld patch later adds the same stats.
+-->
+<Patch>
+
+	<!-- Scout armour -->
+	<Operation Class="PatchOperationSequence">
+		<operations>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_Scout"]/equippedStatOffsets</xpath>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_Scout"]</xpath>
+				<value><equippedStatOffsets /></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_Scout"]/equippedStatOffsets/CarryWeight</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_Scout"]/equippedStatOffsets/CarryWeight</xpath>
+				<value><CarryWeight>30</CarryWeight></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_Scout"]/equippedStatOffsets</xpath>
+				<value><CarryWeight>30</CarryWeight></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_Scout"]/equippedStatOffsets/CarryBulk</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_Scout"]/equippedStatOffsets/CarryBulk</xpath>
+				<value><CarryBulk>20</CarryBulk></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_Scout"]/equippedStatOffsets</xpath>
+				<value><CarryBulk>20</CarryBulk></value>
+			</nomatch>
+		</li>
+		</operations>
+	</Operation>
+
+	<!-- Reiver power armour -->
+	<Operation Class="PatchOperationSequence">
+		<operations>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_ReiverArmor"]/equippedStatOffsets</xpath>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_ReiverArmor"]</xpath>
+				<value><equippedStatOffsets /></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_ReiverArmor"]/equippedStatOffsets/CarryWeight</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_ReiverArmor"]/equippedStatOffsets/CarryWeight</xpath>
+				<value><CarryWeight>60</CarryWeight></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_ReiverArmor"]/equippedStatOffsets</xpath>
+				<value><CarryWeight>60</CarryWeight></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_ReiverArmor"]/equippedStatOffsets/CarryBulk</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_ReiverArmor"]/equippedStatOffsets/CarryBulk</xpath>
+				<value><CarryBulk>40</CarryBulk></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_ReiverArmor"]/equippedStatOffsets</xpath>
+				<value><CarryBulk>40</CarryBulk></value>
+			</nomatch>
+		</li>
+		</operations>
+	</Operation>
+
+	<!-- Phobos power armour -->
+	<Operation Class="PatchOperationSequence">
+		<operations>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_PhobosArmor"]/equippedStatOffsets</xpath>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_PhobosArmor"]</xpath>
+				<value><equippedStatOffsets /></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_PhobosArmor"]/equippedStatOffsets/CarryWeight</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_PhobosArmor"]/equippedStatOffsets/CarryWeight</xpath>
+				<value><CarryWeight>60</CarryWeight></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_PhobosArmor"]/equippedStatOffsets</xpath>
+				<value><CarryWeight>60</CarryWeight></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_PhobosArmor"]/equippedStatOffsets/CarryBulk</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_PhobosArmor"]/equippedStatOffsets/CarryBulk</xpath>
+				<value><CarryBulk>40</CarryBulk></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_PhobosArmor"]/equippedStatOffsets</xpath>
+				<value><CarryBulk>40</CarryBulk></value>
+			</nomatch>
+		</li>
+		</operations>
+	</Operation>
+
+	<!-- Maximus power armour -->
+	<Operation Class="PatchOperationSequence">
+		<operations>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_MaximusArmor"]/equippedStatOffsets</xpath>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_MaximusArmor"]</xpath>
+				<value><equippedStatOffsets /></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_MaximusArmor"]/equippedStatOffsets/CarryWeight</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_MaximusArmor"]/equippedStatOffsets/CarryWeight</xpath>
+				<value><CarryWeight>60</CarryWeight></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_MaximusArmor"]/equippedStatOffsets</xpath>
+				<value><CarryWeight>60</CarryWeight></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_MaximusArmor"]/equippedStatOffsets/CarryBulk</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_MaximusArmor"]/equippedStatOffsets/CarryBulk</xpath>
+				<value><CarryBulk>40</CarryBulk></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_MaximusArmor"]/equippedStatOffsets</xpath>
+				<value><CarryBulk>40</CarryBulk></value>
+			</nomatch>
+		</li>
+		</operations>
+	</Operation>
+
+	<!-- Corvus power armour -->
+	<Operation Class="PatchOperationSequence">
+		<operations>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_CorvusArmor"]/equippedStatOffsets</xpath>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_CorvusArmor"]</xpath>
+				<value><equippedStatOffsets /></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_CorvusArmor"]/equippedStatOffsets/CarryWeight</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_CorvusArmor"]/equippedStatOffsets/CarryWeight</xpath>
+				<value><CarryWeight>60</CarryWeight></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_CorvusArmor"]/equippedStatOffsets</xpath>
+				<value><CarryWeight>60</CarryWeight></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_CorvusArmor"]/equippedStatOffsets/CarryBulk</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_CorvusArmor"]/equippedStatOffsets/CarryBulk</xpath>
+				<value><CarryBulk>40</CarryBulk></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_CorvusArmor"]/equippedStatOffsets</xpath>
+				<value><CarryBulk>40</CarryBulk></value>
+			</nomatch>
+		</li>
+		</operations>
+	</Operation>
+
+	<!-- Aquila power armour -->
+	<Operation Class="PatchOperationSequence">
+		<operations>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_AquillaArmor"]/equippedStatOffsets</xpath>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_AquillaArmor"]</xpath>
+				<value><equippedStatOffsets /></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_AquillaArmor"]/equippedStatOffsets/CarryWeight</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_AquillaArmor"]/equippedStatOffsets/CarryWeight</xpath>
+				<value><CarryWeight>60</CarryWeight></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_AquillaArmor"]/equippedStatOffsets</xpath>
+				<value><CarryWeight>60</CarryWeight></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_AquillaArmor"]/equippedStatOffsets/CarryBulk</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_AquillaArmor"]/equippedStatOffsets/CarryBulk</xpath>
+				<value><CarryBulk>40</CarryBulk></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_AquillaArmor"]/equippedStatOffsets</xpath>
+				<value><CarryBulk>40</CarryBulk></value>
+			</nomatch>
+		</li>
+		</operations>
+	</Operation>
+
+	<!-- Tacticus power armour -->
+	<Operation Class="PatchOperationSequence">
+		<operations>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_TacticusArmor"]/equippedStatOffsets</xpath>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_TacticusArmor"]</xpath>
+				<value><equippedStatOffsets /></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_TacticusArmor"]/equippedStatOffsets/CarryWeight</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_TacticusArmor"]/equippedStatOffsets/CarryWeight</xpath>
+				<value><CarryWeight>60</CarryWeight></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_TacticusArmor"]/equippedStatOffsets</xpath>
+				<value><CarryWeight>60</CarryWeight></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_TacticusArmor"]/equippedStatOffsets/CarryBulk</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_TacticusArmor"]/equippedStatOffsets/CarryBulk</xpath>
+				<value><CarryBulk>40</CarryBulk></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_TacticusArmor"]/equippedStatOffsets</xpath>
+				<value><CarryBulk>40</CarryBulk></value>
+			</nomatch>
+		</li>
+		</operations>
+	</Operation>
+
+	<!-- Gravis power armour (a), and (b) through inheritance -->
+	<Operation Class="PatchOperationSequence">
+		<operations>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_GravisArmor"]/equippedStatOffsets</xpath>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_GravisArmor"]</xpath>
+				<value><equippedStatOffsets /></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_GravisArmor"]/equippedStatOffsets/CarryWeight</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_GravisArmor"]/equippedStatOffsets/CarryWeight</xpath>
+				<value><CarryWeight>80</CarryWeight></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_GravisArmor"]/equippedStatOffsets</xpath>
+				<value><CarryWeight>80</CarryWeight></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_SM_GravisArmor"]/equippedStatOffsets/CarryBulk</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_SM_GravisArmor"]/equippedStatOffsets/CarryBulk</xpath>
+				<value><CarryBulk>55</CarryBulk></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_SM_GravisArmor"]/equippedStatOffsets</xpath>
+				<value><CarryBulk>55</CarryBulk></value>
+			</nomatch>
+		</li>
+		</operations>
+	</Operation>
+
+</Patch>
