@@ -1,6 +1,12 @@
-# GrimWorld 40,000 - Angels of Death
+# GrimWorld 40,000 - Angels of Death [Unofficial Continuation]
 
 For the most up-to-date information regarding migration progress, planned features, compatibility fixes, known issues and upcoming development, please consult the [GrimWorld Development Board](https://github.com/users/HarrowKrodarius/projects/2). The development board is the primary source for current development status across the GrimWorld collection.
+
+![RimWorld](https://img.shields.io/badge/RimWorld-1.7-orange)
+![Version](https://img.shields.io/badge/Version-1.0.0-blue)
+![Status](https://img.shields.io/badge/Status-Active_Development-green)
+![Continuation](https://img.shields.io/badge/Continuation-Unofficial-yellow)
+![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey)
 
 ## Unofficial Continuation
 
@@ -402,21 +408,25 @@ Angels-of-Death/
 ├── 1.6/
 │   └── Historical RimWorld 1.6 content
 ├── 1.7/
-│   ├── Defs/
+│   ├── Defs/          # by definition type, e.g. ThingDefs_Weapons/Ranged
+│   ├── Dormant/       # retained, not loaded (Deathwatch quest, Save Our Ship 2 patch)
 │   ├── Mods/
-│   │   ├── SaveOurShip/
+│   │   ├── CombatExtended/
 │   │   └── Vehicles/
-│   ├── Patches/
-│   └── Textures/
+│   └── Patches/
 ├── About/
 │   └── Module metadata and artwork
 ├── Common/
-│   └── Shared module textures
+│   ├── Dormant/       # earlier emplacement art, not loaded
+│   ├── Mods/
+│   │   └── Vehicles/  # vehicle textures and sounds
+│   └── Textures/      # shared module textures
 ├── WeaponTweakData/
 ├── .gitattributes
 ├── .gitignore
 ├── LoadFolders.xml
 ├── BUILDING.md
+├── LICENSE
 ├── NOTICE.md
 ├── README.md
 └── ROADMAP.md
@@ -426,22 +436,18 @@ Angels of Death does not maintain a local C# source project or runtime assembly 
 
 ### Load Folder Precedence
 
-The existing folder ordering is intentionally preserved.
+RimWorld 1.7 loads, in this order:
 
 ```text
 /
-1.7
 Common
-1.7/Mods/Vehicles (conditional)
+1.7
+Common/Mods/Vehicles (Vehicle Framework)
+1.7/Mods/Vehicles (Vehicle Framework)
+1.7/Mods/CombatExtended (Combat Extended)
 ```
 
-Five turret texture paths exist in both Common and the version-specific directory with different binary contents.
-
-Changing the order without further investigation could alter the selected artwork.
-
-Both texture variants and their existing precedence are therefore preserved.
-
-Representative Heavy Bolter and Lascannon turret rendering passed manual gameplay validation.
+This is the collection standard order (GW-052). Angels of Death previously loaded `Common` after `1.7`, so five older turret emplacement textures in Common overrode the newer art. The newer emplacement art now lives in `Common/Textures`; the earlier art is kept unloaded in `Common/Dormant/OldEmplacementArt`. No texture path exists in more than one loaded folder.
 
 ---
 
@@ -856,13 +862,13 @@ The continuation does not claim ownership of original third-party code, artwork,
 
 ## Licensing and Distribution
 
-The original repository did not contain an identified explicit license file at the inspected migration baseline.
+The Original GrimWorld Team publishes its modules under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
 
-Public availability of source code and assets does not by itself establish permission to redistribute, relicense, or commercially exploit those materials.
+Material covered by that license remains subject to its terms. Continuation adaptations of that material use the same license to the extent that the maintainer holds the necessary rights.
 
-Original copyright and ownership remain with the applicable rights holders.
+This does not establish blanket permission for third-party assets, historical assemblies or underlying intellectual property. Original copyright and ownership remain with the applicable rights holders.
 
-See [NOTICE.md](NOTICE.md) for attribution and distribution considerations.
+See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
 
 ---
 

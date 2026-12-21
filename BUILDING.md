@@ -178,24 +178,22 @@ The active folder configuration is maintained in:
 LoadFolders.xml
 ```
 
-The existing folder order is intentionally preserved.
-
-For RimWorld 1.7:
+For RimWorld 1.7 (collection standard order, GW-052):
 
 ```text
 /
-1.7
 Common
-1.7/Mods/Vehicles (conditional)
+1.7
+Common/Mods/Vehicles (Vehicle Framework)
+1.7/Mods/Vehicles (Vehicle Framework)
+1.7/Mods/CombatExtended (Combat Extended)
 ```
 
-The Common and version-specific directories contain five overlapping turret texture paths with different binary contents.
+No texture path exists in more than one loaded folder. The earlier turret emplacement art is kept unloaded in `Common/Dormant/OldEmplacementArt`.
 
-Do not reorder these directories solely for stylistic consistency.
+The Save Our Ship 2 patch is kept unloaded in `1.7/Dormant/SaveOurShip` until it is reviewed against Odyssey.
 
-Save Our Ship 2 folder activation remains disabled in the existing configuration.
-
-Representative turret graphics passed gameplay acceptance using the preserved load-folder order.
+The 1.6 load configuration is historical and unchanged.
 
 ---
 
