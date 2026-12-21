@@ -56,7 +56,7 @@ This project is not an official continuation endorsed by the original developmen
 | Environment integrity | Passed |
 | Technical migration acceptance | Complete within documented scope |
 | Development integration | Accepted migration integrated and published on staging |
-| Public release | In preparation (Phase 02) |
+| Public release | [Version 1.0.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3860695689), 2026-12-22 |
 
 The standardized Angels of Death module has successfully completed its RimWorld 1.7 technical migration validation using the maintained GrimWorld Framework and Core Imperialis distributions.
 
@@ -168,10 +168,12 @@ Optional dependencies must follow their own requirements and the applicable Grim
 
 ### Steam Workshop
 
-The first Workshop release of the collection is in preparation
-(Phase 02). Until it is announced here, there is no Workshop
-version of this continuation. See [CHANGELOG.md](CHANGELOG.md)
-for what is in version 1.0.0.
+Subscribe to [Angels of Death on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860695689)
+and its required items, or get all modules from the
+[GrimWorld Unofficial collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3860700249).
+See [CHANGELOG.md](CHANGELOG.md) for what is in version 1.0.0.
+
+Questions and feedback are welcome on our [Discord server](https://discord.gg/us55kPb4YE).
 
 ---
 
