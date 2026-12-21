@@ -3,11 +3,13 @@
 	<name>GrimWorld 40,000 - Angels of Death [Unofficial Continuation]</name>
 	<author>Harrow Krodarius &amp; Original GrimWorld Team</author>
 	<packageId>HappyPurging.AgeofDarkness</packageId>
+	<modVersion>1.0.0</modVersion>
 	<modIconPath IgnoreIfNoMatchingField="True">UI/Icons/AngelsofDeathModIcon</modIconPath>
 	<supportedVersions>
 		<li>1.6</li>
 		<li>1.7</li>
 	</supportedVersions>
+	<url>https://github.com/HarrowKrodarius/Angels-of-Death</url>
 	<modDependenciesByVersion>
 		<v1.5>
 			<li>
