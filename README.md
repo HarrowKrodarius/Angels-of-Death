@@ -56,7 +56,7 @@ This project is not an official continuation endorsed by the original developmen
 | Environment integrity | Passed |
 | Technical migration acceptance | Complete within documented scope |
 | Development integration | Accepted migration integrated and published on staging |
-| Public release | Pending collection release readiness |
+| Public release | In preparation (Phase 02) |
 
 The standardized Angels of Death module has successfully completed its RimWorld 1.7 technical migration validation using the maintained GrimWorld Framework and Core Imperialis distributions.
 
@@ -168,9 +168,10 @@ Optional dependencies must follow their own requirements and the applicable Grim
 
 ### Steam Workshop
 
-The original Workshop publication identifier has been removed from the continuation repository.
-
-A new Workshop release will only be prepared when the collection is ready for publication and the necessary distribution permissions have been established.
+The first Workshop release of the collection is in preparation
+(Phase 02). Until it is announced here, there is no Workshop
+version of this continuation. See [CHANGELOG.md](CHANGELOG.md)
+for what is in version 1.0.0.
 
 ---
 
@@ -426,6 +427,7 @@ Angels-of-Death/
 ├── .gitignore
 ├── LoadFolders.xml
 ├── BUILDING.md
+├── CHANGELOG.md
 ├── LICENSE
 ├── NOTICE.md
 ├── README.md
@@ -785,31 +787,12 @@ See [BUILDING.md](BUILDING.md) for development and validation instructions.
 
 ## Known Limitations
 
-The following areas remain outside the completed acceptance scope:
+- Saves made with the original 1.6 versions should load. Keep a backup before you switch.
+- With Hammer of the Imperium active, lascannons do less damage than intended (GW-056).
+- The Save Our Ship 2 patch and the Deathwatch quest are not active.
+- The original disabled volkite weapons are still disabled.
 
-- Combat Extended integration.
-- Vehicle Framework integration with vehicles enabled.
-- Other optional external integrations.
-- Historical RimWorld 1.5 and 1.6 runtime compatibility.
-- Existing colony save compatibility.
-- Dedicated gameplay save serialization validation.
-- Manual gameplay log classification.
-- Playback validation for unused SoundDefs.
-- Gameplay validation for disabled Volkite weapons.
-
-### Future Framework Investigation
-
-The existing Grav Damage implementation contains legacy behavior that may warrant a dedicated modernization task.
-
-Potential investigation areas include inventory stack counts, actual item mass, equipment mass, defensive null handling, threshold validation, and native damage-processing interaction.
-
-These observations are not confirmed gameplay regressions.
-
-Representative Grav Damage gameplay passed during the Angels acceptance session.
-
-The existing Framework painter implementation is retained without speculative refactoring.
-
-Known limitations are not treated as confirmed defects unless supported by reproducible evidence.
+Report problems on the [issue page](https://github.com/HarrowKrodarius/Angels-of-Death/issues).
 
 ---
 
