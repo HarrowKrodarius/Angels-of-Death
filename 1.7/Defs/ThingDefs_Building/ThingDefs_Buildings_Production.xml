@@ -46,6 +46,7 @@
 
     <WorkGiverDef ParentName="GWFabricationWorkGiverBase">
         <defName>DoBillsImperialFabricationBench</defName>
+        <label>work at Astartes workbenches</label>
         <fixedBillGiverDefs>
             <li>HP_ImperialFabricationBench</li>
             <li>GW_SM_ArmorBench</li>
