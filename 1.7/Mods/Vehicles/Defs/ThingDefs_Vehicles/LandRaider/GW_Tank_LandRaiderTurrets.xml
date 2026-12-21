@@ -4,7 +4,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_LandRaider_Lasgun</defName>
 		<label>lasgun</label>
-		<description>A twinlinked Lascannon, faster than singles, but suffers from worse overheating.</description>
+		<description>A twinlinked Lascannon, faster than singles, but suffers from worse overheating.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lascannon battery packs</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_LascannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>OverlordLascannon</shotSound>
 		<projectile>GW_LascanonShot</projectile>
@@ -63,7 +66,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_LandRaider_twinbolter</defName>
 		<label>Twin Heavy Bolter</label>
-		<description>bolt.</description>
+		<description>bolt.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_Heavy_Bolt_Gun_Sound</shotSound>
 		<projectile>GW_Bullet_HeavyBolter</projectile>

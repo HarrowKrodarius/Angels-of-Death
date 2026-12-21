@@ -4,7 +4,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_PredatorAnihilator_MainTurret</defName>
 		<label>Predator main cannon</label>
-		<description>The Predator’s main cannon is a powerful, turret-mounted weapon designed to destroy armored targets and fortified positions with high-impact shells.</description>
+		<description>The Predator’s main cannon is a powerful, turret-mounted weapon designed to destroy armored targets and fortified positions with high-impact shells.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lascannon battery packs</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_LascannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>OverlordLascannon</shotSound>
 		<projectile>GW_LascanonShot</projectile>

@@ -7,7 +7,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Stormhawk_Lastalon</defName>
 		<label>Las-Talon</label>
-		<description>Similar to a lascannon, the Stormhawk's Las-Talon is a heavy laser weapon. Its potent blasts can punch through armored vehicles and fortified targets. Uses lascannon batteries.</description>
+		<description>Similar to a lascannon, the Stormhawk's Las-Talon is a heavy laser weapon. Its potent blasts can punch through armored vehicles and fortified targets. Uses lascannon batteries.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lascannon battery packs</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_LascannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		
 		<turretType>Static</turretType>
 		<shotSound>OverlordLascannon</shotSound>
@@ -85,7 +88,10 @@
 		<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Stormhawk_Stormcannon</defName>
 		<label>Icarus Stormcannon</label>
-		<description>The Stormhawk can mount an Icarus Stormcannon - a rapid-fire, triple-barrel rotary autocannon. While specialising in eliminating hostile aircraft, it can also be turned on enemy vehicles and ground troops as well. Uses autocannon ammo.</description>
+		<description>The Stormhawk can mount an Icarus Stormcannon - a rapid-fire, triple-barrel rotary autocannon. While specialising in eliminating hostile aircraft, it can also be turned on enemy vehicles and ground troops as well. Uses autocannon ammo.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.787cal autocannon ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_AutocannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		
 		<turretType>Static</turretType>
 		<shotSound>Shot_Autocannon</shotSound>
@@ -162,7 +168,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 			<defName>GW_Stormhawk_AssaultCannon</defName>
 			<label>Assault Cannons</label>
-			<description>The Assault Cannon is a rotary gun designed to eliminate enemy personnel and light armor. Uses 0.998 cal bolts.</description>
+			<description>The Assault Cannon is a rotary gun designed to eliminate enemy personnel and light armor. Uses 0.998 cal bolts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+			<descriptionHyperlinks>
+				<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+			</descriptionHyperlinks>
 			<turretType>Rotatable</turretType>
 
 			<shotSound>OverlordHBolter</shotSound>

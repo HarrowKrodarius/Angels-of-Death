@@ -27,7 +27,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_PredatorExecutioner_MainTurret</defName>
 		<label>Predator main cannon</label>
-		<description>The Executioner’s main cannon is a massive, high-caliber gun built to obliterate heavily armored vehicles and fortifications with devastating explosive shells.</description>
+		<description>The Executioner’s main cannon is a massive, high-caliber gun built to obliterate heavily armored vehicles and fortifications with devastating explosive shells.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; plasma cannon cartridges</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyPlasmaNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_TurretSniper</shotSound>
 		<projectile>Bullet_PredatorExecutioner_MainTurret</projectile>

@@ -4,7 +4,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_AOD_PredatorRhino_StormBolter</defName>
 		<label>Rhino Heavy Bolter</label>
-		<description>A turret-mounted heavy bolter used on the Rhino. Fires 0.998 cal bolts.</description>
+		<description>A turret-mounted heavy bolter used on the Rhino. Fires 0.998 cal bolts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_Autocannon</shotSound>
 		<projectile>GW_Bullet_HeavyBolter</projectile>
@@ -71,7 +74,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_AOD_PredatorRhino_SponsonBolter</defName>
 		<label>Rhino Heavy-Bolter</label>
-		<description>A sponson-mounted heavy bolter used on the Rhino. Fires 0.998 cal bolts.</description>
+		<description>A sponson-mounted heavy bolter used on the Rhino. Fires 0.998 cal bolts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_Autocannon</shotSound>
 		<projectile>GW_Bullet_HeavyBolter</projectile>
@@ -153,7 +159,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_AOD_PredatorRhino_SponsonLas</defName>
 		<label>Rhino Las</label>
-		<description>A sponson-mounted heavy Las used on the Rhino. Fires 0.998 cal bolts.</description>
+		<description>A sponson-mounted heavy Las used on the Rhino. Fires 0.998 cal bolts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lascannon battery packs</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_LascannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>OverlordLascannon</shotSound>
 		<projectile>GW_Rhino_LascanonShot</projectile>
@@ -221,7 +230,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_AOD_PredatorRhino_SponsonFlamer</defName>
 		<label>Rhino Flamer</label>
-		<description>A sponson-mounted heavy bolter used on the Rhino. Fires 0.998 cal bolts.</description>
+		<description>A sponson-mounted heavy bolter used on the Rhino. Fires 0.998 cal bolts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; chemfuel</description>
+		<descriptionHyperlinks>
+			<ThingDef>Chemfuel</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_MiniFlameblaster</shotSound>
 		<projectile>GW_Bullet_Flamer</projectile>
@@ -262,7 +274,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_BaalPredator_MainTurret_Rhino</defName>
 		<label>Predator main autocannon</label>
-		<description>The Predator Baal is a fast-attack variant equipped with a flamestorm cannon and additional heavy bolters, built to scorch enemy infantry and clear fortifications with overwhelming fire.</description>
+		<description>The Predator Baal is a fast-attack variant equipped with a flamestorm cannon and additional heavy bolters, built to scorch enemy infantry and clear fortifications with overwhelming fire.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_TurretSniper</shotSound>
 		<projectile>GW_SM_Term_VCannonBullet</projectile>
@@ -323,7 +338,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_PredatorAnihilator_MainTurret_Rhino</defName>
 		<label>Predator main cannon</label>
-		<description>The Predator’s main cannon is a powerful, turret-mounted weapon designed to destroy armored targets and fortified positions with high-impact shells.</description>
+		<description>The Predator’s main cannon is a powerful, turret-mounted weapon designed to destroy armored targets and fortified positions with high-impact shells.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lascannon battery packs</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_LascannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>OverlordLascannon</shotSound>
 		<projectile>GW_LascanonShot</projectile>
@@ -384,7 +402,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_PredatorExecutioner_MainTurret_Rhino</defName>
 		<label>Predator main cannon</label>
-		<description>The Executioner’s main cannon is a massive, high-caliber gun built to obliterate heavily armored vehicles and fortifications with devastating explosive shells.</description>
+		<description>The Executioner’s main cannon is a massive, high-caliber gun built to obliterate heavily armored vehicles and fortifications with devastating explosive shells.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; plasma cannon cartridges</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyPlasmaNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_TurretSniper</shotSound>
 		<projectile>Bullet_PredatorExecutioner_MainTurret</projectile>
@@ -445,7 +466,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Predator_MainTurret_Rhino</defName>
 		<label>Predator main autocannon</label>
-		<description>The Autocannon, a potent ballistic weapon in GrimWorld 40,000, is mounted on a robust vehicle. With a sleek design and formidable presence, this versatile armament embodies precision and rapid-fire capability. Integrated into battle-tested plating, the vehicle signifies the Imperium's relentless might in confronting armored and infantry threats on the tumultuous battlefield.</description>
+		<description>The Autocannon, a potent ballistic weapon in GrimWorld 40,000, is mounted on a robust vehicle. With a sleek design and formidable presence, this versatile armament embodies precision and rapid-fire capability. Integrated into battle-tested plating, the vehicle signifies the Imperium's relentless might in confronting armored and infantry threats on the tumultuous battlefield.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.787cal autocannon ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_AutocannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_TurretSniper</shotSound>
 		<projectile>Bullet_Predator_MainTurret</projectile>

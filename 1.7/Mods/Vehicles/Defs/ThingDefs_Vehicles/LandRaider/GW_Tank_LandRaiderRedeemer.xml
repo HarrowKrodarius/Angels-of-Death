@@ -4,7 +4,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_RedeemerLandRaiderAC_MainTurret</defName>
 		<label>Land Raider main autocannon</label>
-		<description>The Land Raider’s main autocannon is a heavy, twin-linked weapon designed for sustained fire, capable of tearing through infantry and light vehicles with high-velocity shells.</description>
+		<description>The Land Raider’s main autocannon is a heavy, twin-linked weapon designed for sustained fire, capable of tearing through infantry and light vehicles with high-velocity shells.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_TurretSniper</shotSound>
 		<projectile>GW_SM_Term_VCannonBullet</projectile>
@@ -61,7 +64,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_LandRaider_Sidebolter</defName>
 		<label>Hurricane Bolter</label>
-		<description>The Hurricane Bolter is a cluster of linked bolters mounted together, unleashing a storm of rapid-fire rounds to shred infantry and lightly armored targets.</description>
+		<description>The Hurricane Bolter is a cluster of linked bolters mounted together, unleashing a storm of rapid-fire rounds to shred infantry and lightly armored targets.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_Heavy_Bolt_Gun_Sound</shotSound>
 		<projectile>GW_Bullet_HeavyBolter</projectile>
@@ -110,7 +116,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Flamestorm_SideTurret</defName>
 		<label>Flamestorm cannon</label>
-		<description>The Flamestorm Cannon is a powerful flamer weapon that projects torrents of burning promethium, engulfing enemies in fire and overwhelming cover.</description>
+		<description>The Flamestorm Cannon is a powerful flamer weapon that projects torrents of burning promethium, engulfing enemies in fire and overwhelming cover.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; chemfuel</description>
+		<descriptionHyperlinks>
+			<ThingDef>Chemfuel</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_MiniFlameblaster</shotSound>
 		<projectile>GW_Bullet_HeavyFlamer</projectile>

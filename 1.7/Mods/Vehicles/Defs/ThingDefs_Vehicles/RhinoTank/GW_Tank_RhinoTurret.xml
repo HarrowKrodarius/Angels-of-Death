@@ -6,7 +6,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Rhino_Main</defName>
 		<label>Rhino Heavy Bolter Main</label>
-		<description>A turret-mounted heavy bolter used on the Rhino. Fires 0.998 cal bolts.</description>
+		<description>A turret-mounted heavy bolter used on the Rhino. Fires 0.998 cal bolts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_Autocannon</shotSound>
 		<projectile>GW_Bullet_HeavyBolter</projectile>

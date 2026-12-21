@@ -7,7 +7,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Stormtalon_AssaultCannons</defName>
 		<label>Assault cannons</label>
-		<description>The Assault Cannon is a rotary gun designed to eliminate enemy personnel and light armor. Uses 0.998 cal bolts.</description>
+		<description>The Assault Cannon is a rotary gun designed to eliminate enemy personnel and light armor. Uses 0.998 cal bolts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+		</descriptionHyperlinks>
 		
 		<turretType>Rotatable</turretType>
 		<shotSound>OverlordHBolter</shotSound>
@@ -88,7 +91,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 			<defName>GW_StormTalon_Bolter</defName>
 			<label>Bolter</label>
-			<description>The Stormtalon’s twin-linked bolters are ideal for mowing down infantry and light vehicles with a storm of high-velocity rounds. Uses 0.998 cal bolts.</description>
+			<description>The Stormtalon’s twin-linked bolters are ideal for mowing down infantry and light vehicles with a storm of high-velocity rounds. Uses 0.998 cal bolts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+			<descriptionHyperlinks>
+				<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+			</descriptionHyperlinks>
 			<turretType>Static</turretType>
 
 			<shotSound>OverlordHBolter</shotSound>
@@ -165,7 +171,10 @@
 		<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 			<defName>GW_Stormtalon_lascannon</defName>
 			<label>Lascannon</label>
-			<description>The Stormtalon’s twin-linked lascannons are powerful, precision energy weapons mounted side-by-side, designed to pierce heavy armor and demolish fortified targets. Uses lascannon batteries.</description>
+			<description>The Stormtalon’s twin-linked lascannons are powerful, precision energy weapons mounted side-by-side, designed to pierce heavy armor and demolish fortified targets. Uses lascannon batteries.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lascannon battery packs</description>
+			<descriptionHyperlinks>
+				<ThingDef>GW_LascannonammoNonCE</ThingDef>
+			</descriptionHyperlinks>
 			<turretType>Static</turretType>
 
 			<shotSound>OverlordHBolter</shotSound>

@@ -4,7 +4,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_PrimarisTank_Lasgun</defName>
 		<label>lasgun</label>
-		<description>A twinlinked Lascannon, faster than singles, but suffers from worse overheating.</description>
+		<description>A twinlinked Lascannon, faster than singles, but suffers from worse overheating.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lascannon battery packs</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_LascannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		
 		<turretType>Rotatable</turretType>
 		<shotSound>OverlordLascannon</shotSound>
@@ -63,7 +66,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_PrimarisTank_twinpounder</defName>
 		<label>Twin Heavy Bolter</label>
-		<description>bolt.</description>
+		<description>bolt.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_TurretSniper</shotSound>
 		<projectile>GW_Bullet_HeavyBolter</projectile>
@@ -134,7 +140,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Spitetank_Plasmagun</defName>
 		<label>Spite Side</label>
-		<description>plasma.</description>
+		<description>plasma.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; plasma cannon cartridges</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyPlasmaNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_TurretSniper</shotSound>
 		<projectile>GW_Tank_PlasmaShot</projectile>
