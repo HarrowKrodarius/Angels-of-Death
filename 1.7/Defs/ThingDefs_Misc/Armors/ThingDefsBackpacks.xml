@@ -31,7 +31,6 @@
 			</tags>
 		</apparel>
 		<equippedStatOffsets>
-            <CarryBulk MayRequire="CETeam.CombatExtended">50</CarryBulk>
 			<VacuumResistance MayRequire="ludeon.rimworld.odyssey">0.2</VacuumResistance>
 		</equippedStatOffsets>
 		<comps>

@@ -46,17 +46,10 @@
 			<ArmorRating_Blunt>.40</ArmorRating_Blunt>
 			<ArmorRating_Heat>.45</ArmorRating_Heat>
             <Mass>5</Mass>
-            <Bulk MayRequire="CETeam.CombatExtended">8</Bulk>
-            <WornBulk MayRequire="CETeam.CombatExtended">5</WornBulk>
         </statBases>
         <equippedStatOffsets>
-            <ReloadSpeed MayRequire="CETeam.CombatExtended">-0.2</ReloadSpeed>
             <MeleeHitChance>-1</MeleeHitChance>
             <ShootingAccuracyPawn>-4</ShootingAccuracyPawn>
-            <AimingAccuracy MayRequire="CETeam.CombatExtended">-0.08</AimingAccuracy>
-            <Suppressability MayRequire="CETeam.CombatExtended">-0.25</Suppressability>
-            <MeleeCritChance MayRequire="CETeam.CombatExtended">-0.05</MeleeCritChance>
-            <MeleeParryChance MayRequire="CETeam.CombatExtended">1.0</MeleeParryChance>
         </equippedStatOffsets>
         <apparel>
             <drawData>
@@ -90,17 +83,6 @@
                 <li>GW_SM_ArmorBench</li>
             </recipeUsers>
         </recipeMaker>
-        <modExtensions>
-          <li Class="CombatExtended.ShieldDefExtension" MayRequire="CETeam.CombatExtended">
-            <shieldCoverage>
-              <li>Hands</li>
-              <li>Arms</li>
-              <li>Shoulders</li>
-              <li>Torso</li>
-              <li>Neck</li>
-            </shieldCoverage>
-          </li>
-        </modExtensions>
     </ThingDef>
 
     <ThingDef ParentName="GWCombatShieldBase">
@@ -182,16 +164,9 @@
 			<ArmorRating_Sharp>.55</ArmorRating_Sharp>
 			<ArmorRating_Blunt>.47</ArmorRating_Blunt>
 			<ArmorRating_Heat>.50</ArmorRating_Heat>
-            <Bulk MayRequire="CETeam.CombatExtended">8</Bulk>
-            <WornBulk MayRequire="CETeam.CombatExtended">5</WornBulk>
         </statBases>
         <equippedStatOffsets>
-            <ReloadSpeed MayRequire="CETeam.CombatExtended">-0.3</ReloadSpeed>
             <ShootingAccuracyPawn>-0.4</ShootingAccuracyPawn>
-            <AimingAccuracy MayRequire="CETeam.CombatExtended">-0.2</AimingAccuracy>
-            <Suppressability MayRequire="CETeam.CombatExtended">-0.5</Suppressability>
-            <MeleeCritChance MayRequire="CETeam.CombatExtended">-0.2</MeleeCritChance>
-            <MeleeParryChance MayRequire="CETeam.CombatExtended">1.0</MeleeParryChance>
         </equippedStatOffsets>
         <apparel>
             <drawData>
@@ -225,17 +200,6 @@
                 <li>GW_SM_ArmorBench</li>
             </recipeUsers>
         </recipeMaker>
-        <modExtensions>
-          <li Class="CombatExtended.ShieldDefExtension" MayRequire="CETeam.CombatExtended">
-            <shieldCoverage>
-              <li>Hands</li>
-              <li>Arms</li>
-              <li>Shoulders</li>
-              <li>Torso</li>
-              <li>Neck</li>
-            </shieldCoverage>
-          </li>
-        </modExtensions>
     </ThingDef>
 
     <ThingDef ParentName="GWStormShieldBase">
@@ -343,17 +307,10 @@
             <ArmorRating_Sharp>.60</ArmorRating_Sharp>
 			<ArmorRating_Blunt>.35</ArmorRating_Blunt>
 			<ArmorRating_Heat>.45</ArmorRating_Heat>
-			<Bulk MayRequire="CETeam.CombatExtended">8</Bulk>
-            <WornBulk MayRequire="CETeam.CombatExtended">5</WornBulk>
         </statBases>
         <equippedStatOffsets>
-            <ReloadSpeed MayRequire="CETeam.CombatExtended">-0.3</ReloadSpeed>
             <MeleeHitChance>-4</MeleeHitChance>
             <ShootingAccuracyPawn>-0.4</ShootingAccuracyPawn>
-            <AimingAccuracy MayRequire="CETeam.CombatExtended">-0.2</AimingAccuracy>
-            <Suppressability MayRequire="CETeam.CombatExtended">-0.5</Suppressability>
-            <MeleeCritChance MayRequire="CETeam.CombatExtended">-0.2</MeleeCritChance>
-            <MeleeParryChance MayRequire="CETeam.CombatExtended">1.0</MeleeParryChance>
         </equippedStatOffsets>
         <recipeMaker>
             <researchPrerequisite>GW_SM_AstartesBasicShields</researchPrerequisite>
@@ -361,17 +318,6 @@
                 <li>GW_SM_ArmorBench</li>
             </recipeUsers>
         </recipeMaker>
-        <modExtensions>
-          <li Class="CombatExtended.ShieldDefExtension" MayRequire="CETeam.CombatExtended">
-            <shieldCoverage>
-              <li>Hands</li>
-              <li>Arms</li>
-              <li>Shoulders</li>
-              <li>Torso</li>
-              <li>Neck</li>
-            </shieldCoverage>
-          </li>
-        </modExtensions>
     </ThingDef>
 
     <ThingDef ParentName="GWShieldBase">
@@ -435,17 +381,10 @@
         <statBases>
             <StuffEffectMultiplierArmor>1</StuffEffectMultiplierArmor>
             <Mass>12</Mass>
-            <Bulk MayRequire="CETeam.CombatExtended">8</Bulk>
-            <WornBulk MayRequire="CETeam.CombatExtended">5</WornBulk>
         </statBases>
         <equippedStatOffsets>
-            <ReloadSpeed MayRequire="CETeam.CombatExtended">-0.3</ReloadSpeed>
             <MeleeHitChance>-4</MeleeHitChance>
             <ShootingAccuracyPawn>-0.4</ShootingAccuracyPawn>
-            <AimingAccuracy MayRequire="CETeam.CombatExtended">-0.2</AimingAccuracy>
-            <Suppressability MayRequire="CETeam.CombatExtended">-0.5</Suppressability>
-            <MeleeCritChance MayRequire="CETeam.CombatExtended">-0.2</MeleeCritChance>
-            <MeleeParryChance MayRequire="CETeam.CombatExtended">1.0</MeleeParryChance>
         </equippedStatOffsets>
         <recipeMaker>
             <researchPrerequisite>GW_SM_AstartesBasicShields</researchPrerequisite>
@@ -453,16 +392,5 @@
                 <li>GW_SM_ArmorBench</li>
             </recipeUsers>
         </recipeMaker>
-        <modExtensions>
-          <li Class="CombatExtended.ShieldDefExtension" MayRequire="CETeam.CombatExtended">
-            <shieldCoverage>
-              <li>Hands</li>
-              <li>Arms</li>
-              <li>Shoulders</li>
-              <li>Torso</li>
-              <li>Neck</li>
-            </shieldCoverage>
-          </li>
-        </modExtensions>
     </ThingDef>
 </Defs>

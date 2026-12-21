@@ -55,26 +55,6 @@
             <li>GW_SM_Scout</li>
             <li>GW_SM_ScoutCape</li>
         </apparelRequired>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-			    <primaryMagazineCount>
-				    <min>3</min>
-				    <max>5</max>
-			    </primaryMagazineCount>
-				<sidearms>
-					<li>
-						<generateChance>1</generateChance>
-						<sidearmMoney>
-							<min>1000</min>
-							<max>2000</max>
-						</sidearmMoney>
-						<weaponTags>
-							<li>GW_SM_ScoutMelee</li>
-						</weaponTags>
-					</li>
-				</sidearms>
-		    </li>
-        </modExtensions>
     </PawnKindDef>
     
     <!--Put into 4 categories so it's easier to ensure a variety of helmets will be seen-->
@@ -157,26 +137,6 @@
         <disallowedTraits>
             <li>Brawler</li>
         </disallowedTraits>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-			    <primaryMagazineCount>
-				    <min>3</min>
-				    <max>5</max>
-			    </primaryMagazineCount>
-				<sidearms>
-					<li>
-						<generateChance>1</generateChance>
-						<sidearmMoney>
-							<min>1000</min>
-							<max>2000</max>
-						</sidearmMoney>
-						<weaponTags>
-							<li>GW_SM_Melee</li>
-						</weaponTags>
-					</li>
-				</sidearms>
-		    </li>
-        </modExtensions>
     </PawnKindDef>
 
     <PawnKindDef Name="GW_SM_MeleeTier1" ParentName="GW_SM_Light" Abstract="True">
@@ -194,18 +154,6 @@
                 <range>11~13</range>
             </li>
         </skills>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-                <shieldMoney>
-                    <min>1000</min>
-                    <max>2000</max>
-                </shieldMoney>
-                <shieldTags>
-                    <li>GW_SM_CombatShield</li>
-                </shieldTags>
-                <shieldChance>0.9</shieldChance>
-            </li>
-        </modExtensions>
     </PawnKindDef>
 
         <!--Tier 2 - Heavy(Lower)-->
@@ -243,26 +191,6 @@
         <disallowedTraits>
             <li>Brawler</li>
         </disallowedTraits>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-			    <primaryMagazineCount>
-				    <min>3</min>
-				    <max>5</max>
-			    </primaryMagazineCount>
-				<sidearms>
-					<li>
-						<generateChance>1</generateChance>
-						<sidearmMoney>
-							<min>1000</min>
-							<max>2000</max>
-						</sidearmMoney>
-						<weaponTags>
-							<li>GW_SM_Melee</li>
-						</weaponTags>
-					</li>
-				</sidearms>
-		    </li>
-        </modExtensions>
     </PawnKindDef>
 
     <PawnKindDef Name="GW_SM_MeleeTier2" ParentName="GW_SM_LowerHeavy" Abstract="True">
@@ -280,18 +208,6 @@
                 <range>11~13</range>
             </li>
         </skills>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-                <shieldMoney>
-                    <min>1000</min>
-                    <max>2000</max>
-                </shieldMoney>
-                <shieldTags>
-                    <li>GW_SM_CombatShield</li>
-                </shieldTags>
-                <shieldChance>0.9</shieldChance>
-            </li>
-        </modExtensions>
     </PawnKindDef>
 
         <!--Tier 3 - Heavy(Upper)-->
@@ -329,26 +245,6 @@
         <disallowedTraits>
             <li>Brawler</li>
         </disallowedTraits>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-			    <primaryMagazineCount>
-				    <min>3</min>
-				    <max>5</max>
-			    </primaryMagazineCount>
-				<sidearms>
-					<li>
-						<generateChance>1</generateChance>
-						<sidearmMoney>
-							<min>2000</min>
-							<max>4000</max>
-						</sidearmMoney>
-						<weaponTags>
-							<li>GW_SM_Melee</li>
-						</weaponTags>
-					</li>
-				</sidearms>
-		    </li>
-        </modExtensions>
     </PawnKindDef>
 
     <PawnKindDef Name="GW_SM_MeleeTier3" ParentName="GW_SM_UpperHeavy" Abstract="True">
@@ -366,18 +262,6 @@
                 <range>13~15</range>
             </li>
         </skills>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-                <shieldMoney>
-                    <min>2000</min>
-                    <max>4000</max>
-                </shieldMoney>
-                <shieldTags>
-                    <li>GW_SM_StormShield</li>
-                </shieldTags>
-                <shieldChance>0.9</shieldChance>
-            </li>
-        </modExtensions>
     </PawnKindDef>
 
         <!--Tier 4 - Gravis-->
@@ -415,26 +299,6 @@
         <disallowedTraits>
             <li>Brawler</li>
         </disallowedTraits>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-			    <primaryMagazineCount>
-				    <min>3</min>
-				    <max>5</max>
-			    </primaryMagazineCount>
-				<sidearms>
-					<li>
-						<generateChance>1</generateChance>
-						<sidearmMoney>
-							<min>4000</min>
-							<max>6000</max>
-						</sidearmMoney>
-						<weaponTags>
-							<li>GW_SM_Melee</li>
-						</weaponTags>
-					</li>
-				</sidearms>
-		    </li>
-        </modExtensions>
     </PawnKindDef>
 
     <PawnKindDef Name="GW_SM_MeleeTier4" ParentName="GW_SM_Gravis" Abstract="True">
@@ -452,18 +316,6 @@
                 <range>15~17</range>
             </li>
         </skills>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-                <shieldMoney>
-                    <min>4000</min>
-                    <max>7000</max>
-                </shieldMoney>
-                <shieldTags>
-                    <li>GW_SM_StormShield</li>
-                </shieldTags>
-                <shieldChance>0.9</shieldChance>
-            </li>
-        </modExtensions>
     </PawnKindDef>
 
         <!--Tier 5 - Terminator-->
@@ -501,26 +353,6 @@
         <disallowedTraits>
             <li>Brawler</li>
         </disallowedTraits>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-			    <primaryMagazineCount>
-				    <min>3</min>
-				    <max>5</max>
-			    </primaryMagazineCount>
-				<sidearms>
-					<li>
-						<generateChance>1</generateChance>
-						<sidearmMoney>
-							<min>4000</min>
-							<max>6000</max>
-						</sidearmMoney>
-						<weaponTags>
-							<li>GW_SM_Melee</li>
-						</weaponTags>
-					</li>
-				</sidearms>
-		    </li>
-        </modExtensions>
     </PawnKindDef>
 
     <PawnKindDef Name="GW_SM_MeleeTier5" ParentName="GW_SM_Terminator" Abstract="True">
@@ -538,18 +370,6 @@
                 <range>17~20</range>
             </li>
         </skills>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-                <shieldMoney>
-                    <min>7000</min>
-                    <max>10000</max>
-                </shieldMoney>
-                <shieldTags>
-                    <li>GW_SM_StormShield</li>
-                </shieldTags>
-                <shieldChance>0.9</shieldChance>
-            </li>
-        </modExtensions>
     </PawnKindDef>
 
         <!-- Pawns -->

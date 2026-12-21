@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- GW-057 Step 02.4: Combat Extended values moved out of 1.7/Defs/ThingDefs_Misc/Armors/ThingDefsArmors.xml
+	     (they were written inline with MayRequire). Same values; loads only with CE. -->
+
+	<!-- GW_SM_ArmorBase -->
+	<Operation Class="PatchOperationInsert">
+		<xpath>Defs/ThingDef[@Name="GW_SM_ArmorBase"]/apparel/bodyPartGroups/li[text()="Legs"]</xpath>
+		<order>Append</order>
+		<value>
+			<li>Hands</li>
+			<li>Feet</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[@Name="GW_SM_ArmorBase"]/modExtensions</xpath>
+		<value>
+			<li Class="CombatExtended.PartialArmorExt">
+				<stats>
+					<li>
+						<ArmorRating_Sharp>0.8</ArmorRating_Sharp>
+						<parts>
+							<li>Hand</li>
+						</parts>
+					</li>
+					<li>
+						<ArmorRating_Blunt>0.8</ArmorRating_Blunt>
+						<parts>
+							<li>Hand</li>
+						</parts>
+					</li>
+				</stats>
+			</li>
+		</value>
+	</Operation>
+	<!-- GW_SM_IndomitusTerminatorArmor -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_SM_IndomitusTerminatorArmor"]/modExtensions</xpath>
+		<value>
+			<li Class="CombatExtended.PartialArmorExt">
+				<stats>
+					<li>
+						<ArmorRating_Sharp>0.8</ArmorRating_Sharp>
+						<parts>
+							<li>Hand</li>
+						</parts>
+					</li>
+					<li>
+						<ArmorRating_Blunt>0.8</ArmorRating_Blunt>
+						<parts>
+							<li>Hand</li>
+						</parts>
+					</li>
+				</stats>
+			</li>
+		</value>
+	</Operation>
+
+</Patch>

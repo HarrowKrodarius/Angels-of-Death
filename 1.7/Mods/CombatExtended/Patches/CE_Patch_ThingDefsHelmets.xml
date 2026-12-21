@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- GW-057 Step 02.4: Combat Extended values moved out of 1.7/Defs/ThingDefs_Misc/Armors/ThingDefsHelmets.xml
+	     (they were written inline with MayRequire). Same values; loads only with CE. -->
+
+	<!-- GW_SM_HelmetBase -->
+	<Operation Class="PatchOperationInsert">
+		<xpath>Defs/ThingDef[@Name="GW_SM_HelmetBase"]/apparel/layers/li[text()="Overhead"]</xpath>
+		<order>Prepend</order>
+		<value>
+			<li>StrappedHead</li>
+			<li>OnHead</li>
+		</value>
+	</Operation>
+
+</Patch>

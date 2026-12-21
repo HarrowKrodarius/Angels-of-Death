@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- GW-057 Step 02.4: Combat Extended values moved out of 1.7/Defs/ThingDefs_Misc/Armors/ThingDefsBackpacks.xml
+	     (they were written inline with MayRequire). Same values; loads only with CE. -->
+
+	<!-- GW_SM_BackpackBase -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[@Name="GW_SM_BackpackBase"]/equippedStatOffsets</xpath>
+		<value>
+			<CarryBulk>50</CarryBulk>
+		</value>
+	</Operation>
+
+</Patch>

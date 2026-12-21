@@ -46,8 +46,6 @@
 			</bodyPartGroups>
 			<layers>
 				<li>EyeCover</li>
-				<li MayRequire="ceteam.combatextended">StrappedHead</li>
-				<li MayRequire="ceteam.combatextended">OnHead</li>
 				<li>Overhead</li> <!--Needs to be last for the tool to properly label this a helmet-->
 			</layers>
 			<defaultOutfitTags>
