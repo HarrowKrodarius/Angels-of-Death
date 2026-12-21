@@ -19,11 +19,13 @@
     <li>
       <packageId>Grimworld.Framework</packageId>
       <displayName>GrimWorld 40,000 - Framework [Unofficial Continuation]</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=3860692860</steamWorkshopUrl>
       <downloadUrl>https://github.com/HarrowKrodarius/GrimWorld-Framework</downloadUrl>
     </li>
     <li>
       <packageId>Grimworld.Core</packageId>
       <displayName>GrimWorld 40,000 - Core Imperialis [Unofficial Continuation]</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=3860693770</steamWorkshopUrl>
       <downloadUrl>https://github.com/HarrowKrodarius/Core-Imperialis</downloadUrl>
     </li>
   </modDependencies>
