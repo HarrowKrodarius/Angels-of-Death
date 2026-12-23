@@ -73,7 +73,7 @@ Documentation-only synchronization does not require recompilation of unchanged r
 
 ### Angels of Death Migration
 
-Status: Phase 01 technical acceptance and staging publication complete; final collection verification remains.
+Status: Complete; released as version 1.0.0 on 2026-12-22.
 
 The goal is to restore and validate the existing Angels of Death content using the maintained GrimWorld Framework and Core Imperialis distributions.
 
@@ -567,11 +567,11 @@ The Angels manual gameplay session established the need for improved log collect
 
 ## Phase 02 - Initial Collection Release
 
-Status: Planned.
+Status: Complete. Version 1.0.0 was released on 2026-12-22: [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3860695689), part of the [GrimWorld Unofficial collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3860700249).
 
-The release phase begins after the existing collection restoration requirements have been met.
+The order of new work across the collection is in the [central roadmap](https://github.com/HarrowKrodarius/GrimWorld-Framework/blob/main/ROADMAP.md#current-order-of-work).
 
-Objectives:
+Objectives were:
 
 - Establish compatible release baselines.
 - Complete release documentation.
@@ -580,8 +580,6 @@ Objectives:
 - Prepare continuation Workshop metadata.
 - Prepare collection installation instructions.
 - Promote accepted staging branches through the release process.
-
-Stable main promotion is not part of the current Angels migration task.
 
 ---
 
@@ -651,21 +649,21 @@ Any intentional behavioral or balance changes require separate investigation and
 
 ---
 
-## Phase 04 - Genetics Framework
+## Phase 04 - Genetics and Constructs Framework
 
-Status: Planned.
+Status: Planned; the first version is built together with the Necrons (Phase 05).
 
-Collection-wide genetic systems may be separated into a dedicated shared framework.
+Collection-wide genetic systems go into a dedicated shared framework.
 
 Any Angels integration must preserve existing Space Marine functionality and compatibility requirements.
 
 ---
 
-## Phase 05 - Undying Legions Restoration
+## Phase 05 - Necrons, Built From Scratch
 
 Status: Planned.
 
-Undying Legions restoration is scheduled separately from the initial existing-module migration sequence.
+Build a new Necron faction from scratch, with its own faction core (Core-Necrodermis). The earlier plan to restore the original Undying Legions module was dropped on 2026-12-23, and none of its content is used. See the [Necron roadmap](https://github.com/HarrowKrodarius/GrimWorld-Framework/blob/main/NECRONS.md).
 
 ---
 
