@@ -66,7 +66,7 @@
 		<turretType>Rotatable</turretType>
 		<shotSound>OverlordLascannon</shotSound>
 		
-		<projectile>GW_LascanonShot</projectile>
+		<projectile>GW_SM_BuildingBullet_LascanonShot</projectile>
 		<reloadTimer>3.5</reloadTimer>
 		<warmUpTimer>0.4</warmUpTimer>
 		
