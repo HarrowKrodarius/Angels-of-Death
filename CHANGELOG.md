@@ -10,6 +10,10 @@ Player-facing changes to Angels of Death (GrimWorld Unofficial). Versions follow
 - Salamander shoulder pads can be painted again and show their colours.
 - The painter finds the side view of the assault jump pack's second pattern, and the
   back view of the first pattern of Ultramarines helmet (b).
+- The Astartes lascannon turret matches the other lascannons when playing without Combat
+  Extended: 120 damage and 120% armour penetration, instead of 57 and 85%.
+- Vehicle lascannons no longer lose most of their strength when Hammer of the Imperium is
+  active. The rapid-fire lascannon of the Overlord keeps a weaker shot (57 damage).
 
 ## 1.0.0 - 2026-12-22
 
