@@ -3,6 +3,14 @@
 Player-facing changes to Angels of Death (GrimWorld Unofficial). Versions follow the
 [release standard](https://github.com/HarrowKrodarius/GrimWorld-Framework/blob/staging/RELEASING.md).
 
+## 1.0.1 - tbd
+
+### Fixes
+
+- Salamander shoulder pads can be painted again and show their colours.
+- The painter finds the side view of the assault jump pack's second pattern, and the
+  back view of the first pattern of Ultramarines helmet (b).
+
 ## 1.0.0 - 2026-12-22
 
 First release of the unofficial continuation, for RimWorld 1.7. It continues the
